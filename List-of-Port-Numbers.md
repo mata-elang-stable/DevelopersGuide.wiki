@@ -9,9 +9,16 @@
 
 # 2. Defense Center
 
+## 2.1 MQTT
+
+![Mosquitto](https://user-images.githubusercontent.com/11935643/145680851-64b21dfc-22dd-44ff-81ef-fa2813f4500b.png)
+
 | Domain | Product | Service | Range | Port | Remarks |
 | --- | --- | --- | --- | --- | --- |
-| Host | Mosquitto | Broker | public | 1883 |   |
+| Host | Mosquitto | MQTT Broker | public | 1883 |   |
+
+| Domain | Product | Service | Range | Port | Remarks |
+| --- | --- | --- | --- | --- | --- |
 | Docker 1 | Kafka Broker | Kafka Broker | public | 9092 |   |	
 | Docker 1 | Kafka Broker | Kafka Broker | docker | 29092 |   |
 | Docker 1 | Kafka Broker | REST API | docker | 8090 |   |	
