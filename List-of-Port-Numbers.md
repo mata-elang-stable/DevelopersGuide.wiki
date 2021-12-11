@@ -2,8 +2,6 @@
 
 | Domain | Product | Service | Range | Port | Remarks |
 | --- | --- | --- | --- | --- | --- |
-| Host | Snort | REST API | public | 5000 | Pass through to Snort:5000 |
-| Host | Supervisor | supervisord | local | 9001 | Pass through to Supervisor:9001 |
 | Docker | Snort | REST API | public | 5000 |   |
 | Docker | Supervisor | supervisord | local | 9001 |   |
 
