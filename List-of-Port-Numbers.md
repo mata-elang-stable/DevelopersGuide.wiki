@@ -2,7 +2,7 @@
 
 | Domain | Product | Service | Range | Port | Remarks |
 | --- | --- | --- | --- | --- | --- |
-| Docker | Snort | REST API | public | 5000 |   |
+| Docker | Snort API | REST API | public | 5000 |   |
 | Docker | Supervisor | supervisord | local | 9001 |   |
 
 2. Defense Center
