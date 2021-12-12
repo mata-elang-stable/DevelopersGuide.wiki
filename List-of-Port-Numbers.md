@@ -4,6 +4,7 @@
   - [2.1 MQTT (Mosquitto)](#21-mqtt-mosquitto)
   - [2.2 Confluent Platform (Kafka)](#22-confluent-platform-kafka)
   - [2.3 Spark](#23-spark)
+  - [2.4 Hadoop](#24-hadoop)
 
 # 1. Sensor
 
@@ -66,6 +67,10 @@
 | Host | Spark | Spark Application WEB UI | public | 4041,… | WEB UI, In case multiple application are running on the same host |
 | Host | Spark | Spark Driver | public | random |   |	
 
+## 2.4 Hadoop
+
+![Hadoop](https://user-images.githubusercontent.com/11935643/145717600-adad715c-eeed-463f-bc53-654e6ce27bf8.png)
+
 | Domain | Product | Service | Range | Port | Remarks |
 | --- | --- | --- | --- | --- | --- |
 | Host | Hadoop YARN | Resource Manager WEB UI | public | 8089 | WEB UI |
@@ -84,6 +89,9 @@
 | Host | HDFS | DataNode for IPC | public | 9867 |   |	
 | Host | HDFS | Secondary NameNode WEB UI | public | 9868 | WEB UI |
 | Host | HDFS | DataNode Proxy | local | random |   |	
+
+| Domain | Product | Service | Range | Port | Remarks |
+| --- | --- | --- | --- | --- | --- |
 | Host | Cassandra | Cassandra | public | 9042 |   |	
 | Host | Cassandra | Cassandra Storage | local | 7000 |   |	
 | Host | Cassandra | Cassandra JMX | local | 7199 |   |	
