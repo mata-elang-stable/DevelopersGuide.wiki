@@ -4,7 +4,7 @@
 
 | Domain | Product | Service | Range | Port | Remarks |
 | --- | --- | --- | --- | --- | --- |
-| Docker | Snort API | REST API | public | 5000 |   |
+| Docker | Snort API | REST API | public | 5000 | REST API |
 | Docker | Supervisor | supervisord | local | 9001 |   |
 
 # 2. Defense Center
@@ -32,11 +32,11 @@
 | Docker | Schema Registry | JMX | docker | random |   |	
 | Docker | Kafka Connect | Kafka Connect | public | 8083 |   |	
 | Docker | Kafka Connect | JMX | docker | random |   |	
-| Docker | REST Proxy | REST Proxy | public | 8082 |   |	
+| Docker | REST Proxy | REST Proxy | public | 8082 | REST API |	
 | Docker | REST Proxy | JMX | docker | random |   |	
 | Docker | KSQL Server | KSQL Server | public | 8088 |   |	
 | Docker | KSQL Server | JMX | docker | random |   |	
-| Docker | Control Center | Control Center | public | 9021 |   |	
+| Docker | Control Center | Control Center | public | 9021 | WEB UI |	
 | Docker | Control Center | JMX | docker | random |   |	
 | Docker | ZooKeeper | ZooKeeper | public | 2181 |   |	
 | Docker | ZooKeeper | Admin Server | docker | 8080 |   |	
