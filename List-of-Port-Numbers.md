@@ -5,6 +5,7 @@
   - [2.2 Confluent Platform (Kafka)](#22-confluent-platform-kafka)
   - [2.3 Spark](#23-spark)
   - [2.4 Hadoop](#24-hadoop)
+  - [2.5 Cassandra & MongoDB](#25-cassandra--mongodb)
 
 # 1. Sensor
 
@@ -90,13 +91,20 @@
 | Host | HDFS | Secondary NameNode WEB UI | public | 9868 | WEB UI |
 | Host | HDFS | DataNode Proxy | local | random |   |	
 
+## 2.5 Cassandra & MongoDB
+
+![Cassandra](https://user-images.githubusercontent.com/11935643/145717967-4e1080b3-5aec-468c-9a5f-f7f9038246d4.png)
+
 | Domain | Product | Service | Range | Port | Remarks |
 | --- | --- | --- | --- | --- | --- |
 | Host | Cassandra | Cassandra | public | 9042 |   |	
 | Host | Cassandra | Cassandra Storage | local | 7000 |   |	
-| Host | Cassandra | Cassandra JMX | local | 7199 |   |	
-| Host | Cassandra | Cassandra JMX | local | random |   |	
+| Host | Cassandra | JMX | local | 7199 |   |	
+| Host | Cassandra | JMX | local | random |   |	
 | Host | MongoDB | MongoDB | public | 27017 |   |	
+
+| Domain | Product | Service | Range | Port | Remarks |
+| --- | --- | --- | --- | --- | --- |
 | Host | Dashboard | kaspaclient | public | 8000 | Port forwarding to kaspaclient:5000 |
 | Docker 2 | kaspaservices | kaspaservices | docker | 5000 |   |	
 | Docker 2 | kaspaclient | kaspaclient | public | 5000 |   |
