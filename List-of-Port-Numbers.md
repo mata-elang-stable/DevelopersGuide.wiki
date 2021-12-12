@@ -1,8 +1,8 @@
-- [1. Sensor](#1.)
-  - [1.1 Snort](#1.1)
-- [2. Defense Center](#2.)
-  - [2.1 MQTT (Mosquitto)](#2.1)
-  - [2.2 Confluent Platform (Kafka)](#2.2)
+- [1. Sensor](#1-sensor)
+  - [1.1 Snort](#11-snort)
+- [2. Defense Center](#2-defense-center)
+  - [2.1 MQTT (Mosquitto)](#21-mqtt--mosquitto)
+  - [2.2 Confluent Platform (Kafka)](#22-confluent-platform-kafka)
 
 # 1. Sensor
 
