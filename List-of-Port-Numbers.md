@@ -69,7 +69,7 @@
 
 ## 2.4 Hadoop
 
-![Hadoop](https://user-images.githubusercontent.com/11935643/145717600-adad715c-eeed-463f-bc53-654e6ce27bf8.png)
+![Hadoop](https://user-images.githubusercontent.com/11935643/145717770-46daac63-ef81-4bf4-9ef2-c4fc7fa9447e.png)
 
 | Domain | Product | Service | Range | Port | Remarks |
 | --- | --- | --- | --- | --- | --- |
