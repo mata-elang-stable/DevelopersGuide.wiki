@@ -6,6 +6,7 @@
   - [2.3 Spark](#23-spark)
   - [2.4 Hadoop](#24-hadoop)
   - [2.5 Cassandra & MongoDB](#25-cassandra--mongodb)
+  - [2.6 Dashboard (Kaspa & Stevia)](#26-dashboard-kaspa--stevia)
 
 # 1. Sensor
 
@@ -103,9 +104,13 @@
 | Host | Cassandra | JMX | local | random |   |	
 | Host | MongoDB | MongoDB | public | 27017 |   |	
 
+## 2.6 Dashboard (Kaspa & Stevia)
+
+![Dashboard](https://user-images.githubusercontent.com/11935643/145718191-641e4696-cda2-4294-b9b4-1efebfd6f160.png)
+
 | Domain | Product | Service | Range | Port | Remarks |
 | --- | --- | --- | --- | --- | --- |
-| Host | Dashboard | kaspaclient | public | 8000 | Port forwarding to kaspaclient:5000 |
-| Docker 2 | kaspaservices | kaspaservices | docker | 5000 |   |	
-| Docker 2 | kaspaclient | kaspaclient | public | 5000 |   |
-| Host | Stevia	| Stevia | public | 1228 |   |
+| Host | Dashboard | kaspaclient | public | 8800 | WEB UI, Port mapping to kaspaclient:5000 |
+| Docker | kaspaservices | kaspaservices | docker | 5000 |   |	
+| Docker | kaspaclient | kaspaclient | public | 5000 |   |
+| Host | Stevia	| Stevia | public | 1228 | WEB UI |
