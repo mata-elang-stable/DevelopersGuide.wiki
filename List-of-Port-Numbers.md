@@ -27,20 +27,20 @@
 | Docker | Kafka Broker | Kafka Broker | public | 9092 |   |	
 | Docker | Kafka Broker | Kafka Broker | docker | 29092 |   |
 | Docker | Kafka Broker | REST API | docker | 8090 |   |	
-| Docker | Kafka Broker | Kafka JMX | docker | random |   |	
-| Docker | Schema Registry |	Schema Registry | public | 8081 |   |	
-| Docker | Schema Registry | Schema Registry JMX | docker | random |   |	
+| Docker | Kafka Broker | JMX | docker | random |   |	
+| Docker | Schema Registry | Schema Registry | public | 8081 |   |	
+| Docker | Schema Registry | JMX | docker | random |   |	
 | Docker | Kafka Connect | Kafka Connect | public | 8083 |   |	
-| Docker | Kafka Connect | Kafka Connect JMX | docker | random |   |	
+| Docker | Kafka Connect | JMX | docker | random |   |	
 | Docker | REST Proxy | REST Proxy | public | 8082 |   |	
-| Docker | REST Proxy | REST Proxy JMX | docker | random |   |	
+| Docker | REST Proxy | JMX | docker | random |   |	
 | Docker | KSQL Server | KSQL Server | public | 8088 |   |	
-| Docker | KSQL Server | KSQL Server JMX | docker | random |   |	
+| Docker | KSQL Server | JMX | docker | random |   |	
 | Docker | Control Center | Control Center | public | 9021 |   |	
-| Docker | Control Center | Control Center JMX | docker | random |   |	
+| Docker | Control Center | JMX | docker | random |   |	
 | Docker | ZooKeeper | ZooKeeper | public | 2181 |   |	
 | Docker | ZooKeeper | Admin Server | docker | 8080 |   |	
-| Docker | ZooKeeper | ZooKeeper JMX | docker | random |   |	
+| Docker | ZooKeeper | JMX | docker | random |   |	
 
 | Domain | Product | Service | Range | Port | Remarks |
 | --- | --- | --- | --- | --- | --- |
