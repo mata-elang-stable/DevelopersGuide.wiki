@@ -19,6 +19,8 @@
 | Docker | Snort API | REST API | public | 5000 | REST API |
 | Docker | Supervisor | supervisord | local | 9001 |   |
 
+Range: public = external publishing, docker = valid only within Docker, local = valid only on localhost
+
 # 2. Defense Center
 
 ## 2.1 MQTT (Mosquitto)
@@ -28,6 +30,8 @@
 | Domain | Product | Service | Range | Port | Remarks |
 | --- | --- | --- | --- | --- | --- |
 | Host | Mosquitto | MQTT Broker | public | 1883 |   |
+
+Range: public = external publishing, docker = valid only within Docker, local = valid only on localhost
 
 ## 2.2 Confluent Platform (Kafka)
 
@@ -54,6 +58,8 @@
 | Docker | ZooKeeper | Admin Server | docker | 8080 |   |	
 | Docker | ZooKeeper | JMX | docker | random |   |	
 
+Range: public = external publishing, docker = valid only within Docker, local = valid only on localhost
+
 ## 2.3 Spark
 
 ![Spark](https://user-images.githubusercontent.com/11935643/145717374-763e99e8-60bf-4450-a69f-30975562235d.png)
@@ -68,6 +74,8 @@
 | Host | Spark | Spark Application WEB UI | public | 4040 | WEB UI
 | Host | Spark | Spark Application WEB UI | public | 4041,… | WEB UI, In case multiple application are running on the same host |
 | Host | Spark | Spark Driver | public | random |   |	
+
+Range: public = external publishing, docker = valid only within Docker, local = valid only on localhost
 
 ## 2.4 Hadoop
 
@@ -92,6 +100,8 @@
 | Host | HDFS | Secondary NameNode WEB UI | public | 9868 | WEB UI |
 | Host | HDFS | DataNode Proxy | local | random |   |	
 
+Range: public = external publishing, docker = valid only within Docker, local = valid only on localhost
+
 ## 2.5 Cassandra & MongoDB
 
 ![Cassandra](https://user-images.githubusercontent.com/11935643/145717967-4e1080b3-5aec-468c-9a5f-f7f9038246d4.png)
@@ -104,6 +114,8 @@
 | Host | Cassandra | JMX | local | random |   |	
 | Host | MongoDB | MongoDB | public | 27017 |   |	
 
+Range: public = external publishing, docker = valid only within Docker, local = valid only on localhost
+
 ## 2.6 Dashboard (Kaspa & Stevia)
 
 ![Dashboard](https://user-images.githubusercontent.com/11935643/145718191-641e4696-cda2-4294-b9b4-1efebfd6f160.png)
@@ -114,3 +126,5 @@
 | Docker | Kaspa | kaspaservices | docker | 5000 |   |	
 | Docker | Kaspa | kaspaclient | docker | 5000 |   |
 | Host | Stevia	| Stevia | public | 1228 | WEB UI |
+
+Range: public = external publishing, docker = valid only within Docker, local = valid only on localhost
