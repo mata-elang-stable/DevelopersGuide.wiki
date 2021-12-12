@@ -112,5 +112,5 @@
 | --- | --- | --- | --- | --- | --- |
 | Host | Dashboard | kaspaclient | public | 8800 | WEB UI, Port mapping to kaspaclient:5000 |
 | Docker | kaspaservices | kaspaservices | docker | 5000 |   |	
-| Docker | kaspaclient | kaspaclient | public | 5000 |   |
+| Docker | kaspaclient | kaspaclient | docker | 5000 |   |
 | Host | Stevia	| Stevia | public | 1228 | WEB UI |
