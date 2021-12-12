@@ -104,7 +104,7 @@ Range: public = external publishing, docker = valid only within Docker, local = 
 
 ## 2.5 Cassandra & MongoDB
 
-![Cassandra](https://user-images.githubusercontent.com/11935643/145717967-4e1080b3-5aec-468c-9a5f-f7f9038246d4.png)
+![Cassandra](https://user-images.githubusercontent.com/11935643/145719254-68059d88-b7a7-4aaf-941a-91a97488a3f3.png)
 
 | Domain | Product | Service | Range | Port | Remarks |
 | --- | --- | --- | --- | --- | --- |
@@ -118,7 +118,7 @@ Range: public = external publishing, docker = valid only within Docker, local = 
 
 ## 2.6 Dashboard (Kaspa & Stevia)
 
-![Dashboard](https://user-images.githubusercontent.com/11935643/145718191-641e4696-cda2-4294-b9b4-1efebfd6f160.png)
+![Dashboard](https://user-images.githubusercontent.com/11935643/145719251-e64ca3d1-34ad-4fad-8041-ef16c8c77517.png)
 
 | Domain | Product | Service | Range | Port | Remarks |
 | --- | --- | --- | --- | --- | --- |
