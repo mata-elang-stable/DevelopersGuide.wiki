@@ -17,7 +17,7 @@
 | --- | --- | --- | --- | --- | --- |
 | Host | Mosquitto | MQTT Broker | public | 1883 |   |
 
-## 2.1 Confluent Platform (Kafka)
+## 2.2 Confluent Platform (Kafka)
 
 ![Confluent Management](https://user-images.githubusercontent.com/11935643/145713845-cfeb0692-df8e-4c66-beec-7529d12adef0.png)
 ![Confluent DataFlow](https://user-images.githubusercontent.com/11935643/145713849-d483cbd2-b20b-468c-abe2-8f587f49a849.png)
