@@ -128,3 +128,16 @@ Range: public = external publishing, docker = valid only within Docker, local = 
 | Host | Stevia	| Stevia | public | 1228 | WEB UI |
 
 Range: public = external publishing, docker = valid only within Docker, local = valid only on localhost
+
+## 2.7 ELK (Elasticsearch, Logstash & Kibana)
+
+[ELK]
+
+| Domain | Product | Service | Range | Port | Remarks |
+| --- | --- | --- | --- | --- | --- |
+| Docker | Elasticsearch |   | public | 9200-9300 | WEB UI? |	
+| Docker | Elasticsearch |   | public | 9300-9400 |   |
+| Docker | Logstash |   |   |   |   |
+| Docker | Kibana |   |   |   |   |
+
+Range: public = external publishing, docker = valid only within Docker, local = valid only on localhost
