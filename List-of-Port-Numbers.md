@@ -7,6 +7,7 @@
   - [2.4 Hadoop](#24-hadoop)
   - [2.5 Cassandra & MongoDB](#25-cassandra--mongodb)
   - [2.6 Dashboard (Kaspa & Stevia)](#26-dashboard-kaspa--stevia)
+  - [2.7 ELK (Elasticsearch, Logstash & Kibana)](#27-elk-elasticsearch-logstash--kibana)
 
 # 1. Sensor
 
@@ -135,7 +136,7 @@ Range: public = external publishing, docker = valid only within Docker, local = 
 
 | Domain | Product | Service | Range | Port | Remarks |
 | --- | --- | --- | --- | --- | --- |
-| Docker | Elasticsearch |   | public | 9200-9300 | WEB UI? |	
+| Docker | Elasticsearch | REST API | public | 9200-9300 | REST API |	
 | Docker | Elasticsearch |   | public | 9300-9400 |   |
 | Docker | Logstash |   |   |   |   |
 | Docker | Kibana |   |   |   |   |
