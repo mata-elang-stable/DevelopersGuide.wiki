@@ -136,8 +136,8 @@ Range: public = external publishing, docker = valid only within Docker, local = 
 
 | Domain | Product | Service | Range | Port | Remarks |
 | --- | --- | --- | --- | --- | --- |
-| Docker | Elasticsearch | REST API | public | 9200-9300 | REST API |	
-| Docker | Elasticsearch | Node | public | 9300-9400 |   |
+| Docker | Elasticsearch | REST API | public | 9200 | REST API |	
+| Docker | Elasticsearch | Node | public | 9300 |   |
 | Docker | Logstash |   |   |   |   |
 | Docker | Kibana | Kibana | public | 5601 | WEB UI |
 
