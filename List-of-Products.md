@@ -9,4 +9,4 @@
 | Apache Hadoop | 3.2.2 | Jan. 2021 |     |
 | Apache Cassandra | 3.11.11 | June 2021 |     |
 | MongoDB | 4.2.17 | Sep. 2021 |     |
-| Java | OpenJDK8 312 | Oct. 2021 |     |
+| Java: OpenJDK | 8.312 | Oct. 2021 |     |
