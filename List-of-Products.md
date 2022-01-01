@@ -1,6 +1,6 @@
-| Product | Version | Release |     | 
+| Product | Version | Release | End of Support / Life | 
 | --- | --- | --- | --- |
-| OS: Ubuntu | 18.04.6 LTS | Sep. 2021 |     |
+| OS: Ubuntu | 18.04.6 LTS | Sep. 2021 | Apr. 2023 |
 | Snort | 2.9.15.1 | June 2020 |     |
 | pulledpork | 0.7.3 | Dec. 2017 |     |
 | Eclipse Mosquitto | 2.9.15.1 | Mar. 2018 |     |
@@ -9,4 +9,4 @@
 | Apache Hadoop | 3.2.2 | Jan. 2021 |     |
 | Apache Cassandra | 3.11.11 | June 2021 |     |
 | MongoDB | 4.2.17 | Sep. 2021 |     |
-| Java: OpenJDK | 8.312 | Oct. 2021 |     |
+| Java: OpenJDK | 8.312 | Oct. 2021 | May 2026 |
