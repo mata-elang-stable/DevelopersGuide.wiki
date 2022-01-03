@@ -4,7 +4,7 @@
 | Snort | 2.9.19 | Dec. 2021 |     |
 | pulledpork | 0.7.3 | Dec. 2017 |     |
 | Eclipse Mosquitto | 1.4.15 | Mar. 2018 |     |
-| Confluent Platform / Apache Kafka | 5.4.0 / 2.4.0 | Jan. 2020 |     |
+| Confluent Platform / Apache Kafka | 6.2.2 / 2.8.x | June 2023 |     |
 | Apache Spark | 2.4.8 | May 2021 |     |
 | Apache Hadoop | 3.2.2 | Jan. 2021 |     |
 | Apache Cassandra | 3.11.11 | June 2021 |     |
