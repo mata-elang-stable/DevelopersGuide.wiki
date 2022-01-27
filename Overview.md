@@ -2,7 +2,7 @@
 The Developer's Guide is a manual for people to participate in the development of Mata Elang. The two clear objectives are, (1) _**to share the development procedure for smooth and efficient development**_, and (2) _**to understand the contents/structure of MataElang correctly and to make it clearer and more correct**_. This is to have a clear and correct analysis of the current situation and discovery of issues. It is desirable to have this guide to facilitate mutual understanding between participants and management, to make participation easy to join us, and to improve MataElang as a security system. 
 
 ## Background
-Mata Elang was initialized as a private repository in 2018 by LabJarkom C307-Politeknik Elektronika Negeri Surabaya (R&D ver.). After that, this repository forked this was created to improve quality and put it into practical use as LONG TERM SUPPORT (LTS) as a stable ver. Mata-Elang-Stable is released as Open source software (OSS) jointly by _**PENS and UI, JICA**_.
+Mata Elang was initialized as a private repository in 2018 by LabJarkom C307-Politeknik Elektronika Negeri Surabaya (R&D ver.). After that, this repository (Stable ver.) forked this was created to improve quality and put it into practical use as LONG TERM SUPPORT (LTS). _**Mata-Elang-Stable**_ is released as Open source software (OSS) jointly by _**PENS and UI, JICA**_.
 
 ## Mata Elang Community
 The community is the project committee as a management body. The following table shows the respective roles of the people in the MataElang community. 
