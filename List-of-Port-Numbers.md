@@ -142,3 +142,5 @@ Range: public = external publishing, docker = valid only within Docker, local = 
 | Docker | Kibana | Kibana | public | 5601 | WEB UI |
 
 Range: public = external publishing, docker = valid only within Docker, local = valid only on localhost
+
+[>> Back to HOME](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki/)
