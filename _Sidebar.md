@@ -1,6 +1,5 @@
 # Developer's Guide for Mata Elang 
-Welcome to the Developer's Guide wiki!
-<br>
+- [HOME](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki)
 
 ## Overview
 -  [**Purpose of This Document**]
