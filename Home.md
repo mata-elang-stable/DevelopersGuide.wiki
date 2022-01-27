@@ -8,18 +8,18 @@ Welcome to the Developer's Guide wiki!
 - [**Mata Elang Community**](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki/Overview#mata-elang-community)  
 
 ## Development  
-- Development Policy
-- Managing Source Code with Git  
-- Development Procedure
-- Testing
-- Quality assurance
-- Precautions
-- Coding Standards
-- License 
-- Documentation Management
+- [**Development Policy**](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki/Development#development-policy)
+- [**Managing Source Code with Git**](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki/Development#managing-source-code-with-git)  
+- [**Development Procedure**](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki/Development#development-procedure)
+- [**Testing**](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki/Development#testing)
+- [**Quality assurance**](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki/Development#quality-assurance)
+- [**Precautions**](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki/Development#precautions)
+- [**Coding Standards**](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki/Development#coding-standards)
+- [**License**](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki/Development#license) 
+- [**Documentation Management**](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki/Development#documentation-management)
 
 ## Manegement
-- Version control of MataElang
+- [**Version control of MataElang**]()
 
 ## System Overview
 - System Architecture
