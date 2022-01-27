@@ -7,15 +7,15 @@ Mata Elang was initialized as a private repository in 2018 by LabJarkom C307-Pol
 ## Mata Elang Community
 The community has 2 bodies; One is the project committee as a management body and the other is the project itself as an implementation body. The responsibility of each role is described in the following tables.  
 
-### ◆ Defining the roles of the people involved
+### 1. Defining the roles of the people involved
 |  Name  |  Explanation  |
 | :----: | :----: |
 |  **UI-PENS Mata Elang Steering Committee​**  |  Develop a stable version of Mata Elang and release it to the target users.​ <br> Promote the use of Mata Elang to relevant parties and support its deployment.​ |
-| **Project Leader** | ☑ Responsible for active control of the project​ <br> ☑ Interface between the committee and the project, and has the accountability of the project​ |
-|  Committers | ☑ Has written access to the code repository​ <br> ☑ Responsible for the quality assurance, documentation, and user support​ <br> ☑ Has a signed agreement regarding intellectual property​  |
+| **Project Leader** | - Responsible for active control of the project​ <br> - Interface between the committee and the project, and has the accountability of the project​ |
+|  Committers | - Has written access to the code repository​ <br> - Responsible for the quality assurance, documentation, and user support​ <br> - Has a signed agreement regarding intellectual property​  |
 |  Developers / Contributors  |  Contributes to the project in the form of code or documentation​  |
 |  Users  | TD |
 
-### ◆ Contact
+### 2. Contact
 - ***
 - ***
