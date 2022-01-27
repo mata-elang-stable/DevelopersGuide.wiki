@@ -8,8 +8,8 @@ Welcome to the Developer's Guide wiki!
 - [**Mata Elang Community**](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki/Overview#mata-elang-community)  
 
 ## 2. System Overview
-- System Architecture
-- System Configuration  
+- [**System Architecture**](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki/System-Architecture)
+- [**System Configuration**](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki/System-Configuration)  
 -- Minimum configuration  
 - [List of Products](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki/list-of-products)   
 - [List of Port Numbers](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki/list-of-port-numbers)   
