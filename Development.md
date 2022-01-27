@@ -1,6 +1,6 @@
 ## Development Policy
 ## Managing Source Code with Git  
-## Development procedure
+## Development Procedure
 #### Step 1 :
 ## Testing
 ## Quality Assurance
