@@ -11,12 +11,11 @@ The community has 2 bodies; One is the project committee as a management body an
 |  Name  |  Explanation  |
 | :----: | :----: |
 |  **UI-PENS Mata Elang Steering Committee​**  |  Develop a stable version of Mata Elang and release it to the target users.​ <br> Promote the use of Mata Elang to relevant parties and support its deployment.​ |
-|  **Mata Elang Core Project for Research Committee**  |  Study of new technologies and new functions applied to security OSS tools.​ <br> Control the development of various study projects.​ |
 | **Project Leader** | ☑ Responsible for active control of the project​ <br> ☑ Interface between the committee and the project, and has the accountability of the project​ |
 |  Committers | ☑ Has written access to the code repository​ <br> ☑ Responsible for the quality assurance, documentation, and user support​ <br> ☑ Has a signed agreement regarding intellectual property​  |
 |  Developers / Contributors  |  Contributes to the project in the form of code or documentation​  |
 |  Users  | TD |
 
 ### ◆ Contact
-- Mr. Ferry Astika Saputra (PENS)​
-- Dr. I Gde Dharma Nugraha (EE-UI)
+- ***
+- ***
