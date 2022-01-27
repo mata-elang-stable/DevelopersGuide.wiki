@@ -1,3 +1,3 @@
 ## Purpose of This Document
-## Back Ground
+## Background
 ## Defining the roles of the people involved
