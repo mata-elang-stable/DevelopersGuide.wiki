@@ -6,3 +6,4 @@ The sensors or base modules are designed to run in the cloud computing environme
 
 Figure 2. System Architecture Diagram
 
+[>> Back to HOME](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki/)
