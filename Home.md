@@ -3,9 +3,9 @@ Welcome to the Developer's Guide wiki!
 <br>
 
 ## Overview
--  [**Purpose of This Document**](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki/Overview#purpose-of-this-document)
+- [**Purpose of This Document**](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki/Overview#purpose-of-this-document)
 - [**Background**](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki/Overview#background)
-- [**Defining the roles of the people involved**](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki/Overview#background)  
+- [**Mata Elang Community**](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki/Overview#mata-elang-community)  
 
 ## Development  
 - Development Policy
