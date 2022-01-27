@@ -2,7 +2,7 @@
 Welcome to the Developer's Guide wiki!
 <br>
 
-- [HOME](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki)
+- [**HOME**](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki)
 
 ## Overview
 - [**Purpose of This Document**](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki/Overview#purpose-of-this-document)
@@ -13,8 +13,8 @@ Welcome to the Developer's Guide wiki!
 - [**System Architecture**](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki/System-Architecture)
 - [**System Configuration**](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki/System-Configuration)  
 -- Minimum configuration  
-- [List of Products](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki/list-of-products)   
-- [List of Port Numbers](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki/list-of-port-numbers)   
+- [**List of Products**](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki/list-of-products)   
+- [**List of Port Numbers**](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki/list-of-port-numbers)   
 - Memory Usage per Service  
 
 ## Development  
