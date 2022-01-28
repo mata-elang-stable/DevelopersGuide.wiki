@@ -18,7 +18,7 @@ Welcome to the Developer's Guide wiki!
 ## 3. Development  
 - [**Development Policy**](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki/Development#development-policy)
 - [**Managing Source Code with Git**](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki/Managing-Source-Code-with-Git)  
-- [**Development Procedure**](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki/Development#development-procedure)
+- [**Development Procedure**](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki/Development-Procedure)
 - [**Testing**](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki/Development#testing)
 - [**Quality assurance**](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki/Development#quality-assurance)
 - [**Precautions**](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki/Development#precautions)
