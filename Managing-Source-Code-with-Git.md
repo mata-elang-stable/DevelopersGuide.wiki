@@ -1,4 +1,3 @@
-# The Git branching model for Mata Elang
 ## The Main branches
 Mata Elang repository have two main branches, `master` and `develop`. In generally, The **main branch** is derivation source for the **supporting branch**. 
 <img src="https://user-images.githubusercontent.com/89955708/151509375-cdee61fa-e2c8-4461-8e36-5ce9e619c6e7.png" width="500px" alt="Two Main branches" title="Two Main Branches">
@@ -25,3 +24,4 @@ Source : <a href="https://nvie.com/posts/a-successful-git-branching-model/"><i> 
 | bugfix  | A branch to fix bugs in the source under development | develop | develop |
 | hotfix  | A branch to fix bugs in public sources | master | develop, master |
 
+[>> Back to HOME](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki)
