@@ -1,4 +1,4 @@
-## Overview of Mata Elang
+## System of Mata Elang
 - Mata Elang is an **_Intrusion Detection System (IDS)_** for the protected networks
 - **A defense center system** architecture for a cloud environment was developed to process and analyze gathering reports from the sensors in the different networks　(See *Figure 1.*)
 - **The sensors or base module**s are designed to run in the cloud computing environment. The sensors can be installed in the networks from the core module (central defense system) 
