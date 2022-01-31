@@ -23,8 +23,8 @@ Welcome to the Developer's Guide wiki!
 - [**Quality Assurance**](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki/Quality-Assurance)
 - Precautions
 - [**Coding Standards**](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki/Coding-Standards)
-- [**License**](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki/license) 
-- [**Documentation Management**](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki/documentation-management)
+- [**License**](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki/License) 
+- [**Documentation Management**](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki/Documentation-Management)
 
 ## 4. Manegement
 - Version control of MataElang
