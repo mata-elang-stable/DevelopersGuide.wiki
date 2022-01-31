@@ -12,9 +12,9 @@ The community is the project committee as a management body. The following table
 | :----: | :----: |
 |  **UI-PENS Mata Elang Steering Committee​**  |  Develop a stable version of Mata Elang and release it to the target users.​ <br> Promote the use of Mata Elang to relevant parties and support its deployment.​ |
 | **Project Leader** | - Responsible for active control of the project​ <br> - Interface between the committee and the project, and has the accountability of the project​ |
-|  Committers | - Has written access to the code repository​ <br> - Responsible for the quality assurance, documentation, and user support​ <br> - Has a signed agreement regarding intellectual property​  |
-|  Developers / Contributors  |  Contributes to the project in the form of code or documentation​  |
-|  Users  | TD |
+|  Committers | - Having written access to the code repository​ <br> - Responsible for the quality assurance, documentation, and user support​ <br> - Having a signed agreement regarding intellectual property​  |
+|  Developers / Contributors  |  Contributing to the project in the form of code or documentation​  |
+|  Users  | Using a protected subnet which is monitored by Mata Elang |
 
 ### 2. Contact
 - ***
