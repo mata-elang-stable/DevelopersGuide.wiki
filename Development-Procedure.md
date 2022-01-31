@@ -9,7 +9,10 @@ git clone <REPOSITORY_URL>
 cd <PROJECT_FOLDER>
 git checkout -b <BRANCH_NAME>
 ```
-### Step3: Cording & Test
+### Step3: Coding & Test
+- See the detail of Coding in the *[Coding Standards](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki/Coding-Standards)*
+- See the detail of Testing in the *[Testing](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki/Testing)*
+
 ### Step4: Commit
 ```
 git push --set-upstream origin <BRANCH_NAME>
