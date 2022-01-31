@@ -16,16 +16,16 @@ Welcome to the Developer's Guide wiki!
 - Memory Usage per Service  
 
 ## 3. Development  
-- [**Development Policy**](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki/Development#development-policy)
+- [**Development Policy**](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki/Development-Policy)
 - [**Managing Source Code with Git**](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki/Managing-Source-Code-with-Git)  
 - [**Development Procedure**](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki/Development-Procedure)
-- [**Testing**](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki/Development#testing)
-- [**Quality assurance**](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki/Development#quality-assurance)
-- [**Precautions**](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki/Development#precautions)
-- [**Coding Standards**](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki/Development#coding-standards)
-- [**License**](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki/Development#license) 
+- [**Testing**](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki/Testing)
+- [**Quality assurance**](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki/Quality-assurance)
+- Precautions
+- [**Coding Standards**](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki/Coding Standards)
+- [**License**](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki/license) 
 - [**Documentation Management**](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki/Development#documentation-management)
 
 ## 4. Manegement
-- [**Version control of MataElang**]()
+- Version control of MataElang
 
