@@ -12,7 +12,7 @@ The minimum configuration is a configuration with **one sensor** and **one host 
 **Figure2. Network Configuration Diagram**
 
 
-## Prerequisite for the minimum configuration
+## Prerequisite for the Minimum Configuration
 ### 1. Data Source
 | Type |Requirements|Version/Model|Quantity|Notes|
 |:--:|:--:|:--:|:--:|:--:|	
