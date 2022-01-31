@@ -5,7 +5,7 @@
 
 **The system architecture diagram** of Mata Elang, including the defense center, the data source was described in the following _**Figure 1**_.
 
-![R D](https://user-images.githubusercontent.com/11935643/147902302-3ad2dc36-861f-4a9a-b841-c268e48f578a.png "Figure 1. System Architecture Diagram")
+![R D](https://user-images.githubusercontent.com/89955708/151763682-5fbcc189-f2ff-4e2a-b1dc-127e90d30e18.png "Figure 1. System Architecture Diagram")
 
 **Figure 1. System Architecture Diagram** 
 
