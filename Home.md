@@ -16,7 +16,7 @@ Welcome to the Developer's Guide wiki!
 - Memory Usage per Service  
 
 ## 3. Development  
-- [**Development Policy**](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki/Development-Policy)
+- [Development Policy](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki/Development-Policy)
 - [**Managing Source Code with Git**](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki/Managing-Source-Code-with-Git)  
 - [**Development Procedure**](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki/Development-Procedure)
 - [**Testing**](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki/Testing)
@@ -24,7 +24,7 @@ Welcome to the Developer's Guide wiki!
 - Precautions
 - [**Coding Standards**](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki/Coding-Standards)
 - [**License**](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki/License) 
-- [**Documentation Management**](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki/Documentation-Management)
+- [Documentation Management](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki/Documentation-Management)
 
 ## 4. Manegement
 - Version control of MataElang
