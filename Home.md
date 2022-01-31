@@ -20,11 +20,11 @@ Welcome to the Developer's Guide wiki!
 - [**Managing Source Code with Git**](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki/Managing-Source-Code-with-Git)  
 - [**Development Procedure**](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki/Development-Procedure)
 - [**Testing**](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki/Testing)
-- [**Quality assurance**](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki/Quality-assurance)
+- [**Quality Assurance**](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki/Quality-Assurance)
 - Precautions
-- [**Coding Standards**](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki/Coding Standards)
+- [**Coding Standards**](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki/Coding-Standards)
 - [**License**](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki/license) 
-- [**Documentation Management**](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki/Development#documentation-management)
+- [**Documentation Management**](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki/documentation-management)
 
 ## 4. Manegement
 - Version control of MataElang
