@@ -1,4 +1,4 @@
-# *Let's join in the development of the Mata Elang repository!*
+## *Let's join in the development of the Mata Elang repository!*
 ### Step1: Fork the repository of Mata Elang to your repository
 ```
 git clone <REPOSITORY_URL>
