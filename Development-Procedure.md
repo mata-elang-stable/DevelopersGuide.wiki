@@ -18,4 +18,7 @@ git checkout -b <BRANCH_NAME>
 git push --set-upstream origin <BRANCH_NAME>
 ```
 
+- Make sure to add a comment when you commit.
+- Please describe the changes in detail in the comments.
+
 [>> Back to HOME](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki)
