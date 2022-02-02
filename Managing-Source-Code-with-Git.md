@@ -1,3 +1,6 @@
+We use GitHub as out application version control. Mata Elang Project is hosted on Github as a public organization for collaboration (https://github.com/mata-elang-stable).
+The repository of Mata Elang is publicly accessible. Everyone can propose changes by forking the repository by using the pull request feature.
+
 ## Two Main Branches of Mata Elang
 ***Mata Elang repository*** have two main branches, `master` and `develop`. In generally, The **main branch** is derivation source for the **supporting branch**. 
 
