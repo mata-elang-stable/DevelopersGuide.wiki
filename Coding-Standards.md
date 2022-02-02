@@ -9,6 +9,7 @@ In Mata Elang development, we have a minimum coding standard for developers to u
 - [Comments](#comments)
 - [Indentation](#indentation)
 - [Spacing](#spacing)
+- [License](#License)
 
 ## Declare
   - Be sure to declare variables and functions **at the beginning of the script**
@@ -88,7 +89,6 @@ num = 2
 num = num + a
 if num == 5: print('Pattern is 5')
 ```
-  - Use of the information before including the coding script
 
 ## Indentation
   - Use spaces, not tabs
@@ -179,4 +179,3 @@ while(result < 3) :
     print(result)
     result += 1   
 ```
-
