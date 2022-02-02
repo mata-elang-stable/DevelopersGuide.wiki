@@ -10,29 +10,173 @@ In Mata Elang development, we have a minimum coding standard for developers to u
 - [Indentation](#indentation)
 - [Spacing](#spacing)
 
-### Declare
-  - Be sure to declare variables and functions at the beginning of the script
+## Declare
+  - Be sure to declare variables and functions **at the beginning of the script**
+
+**Right:**
+```python
+int intColumnA
+int intColumnB
+int intColumnC
+
+intColumnA = 123
+intColumnB = 223
+intColumnC = 323
+```
+
+**Wrong:**
+```python
+int intColumnA
+int intColumnB
+
+intColumnA = 123
+intColumnB = 223
+
+int intColumnC
+
+intColumnC = 323
+```
   
-### Names
+## Names
   - Naming variables are adjusted globally for easy understanding by others
   - Use descriptive verbs in function names
 
-### Line breaking
+**Right:**
+```python
+def AddNum():
+```
+
+**Wrong:**
+```python
+def Num():
+```
+
+
+## Line breaking
   - Each statement should get its own line
 
-### Comments
+**Right**
+```python
+num = 2
+num = num + a
+if num == 5:
+   print('Number is 5')
+```
+
+**Wrong**
+```python
+num = 2
+num = num + a
+if num == 5: print('Number is 5')
+```
+
+## Comments
   - Comments must be added for understandable reasons in every statement context
+
+**Right :**
+```python
+# Show the number to check the pattern 
+num = 2
+num = num + a
+if num == 5: print('Pattern is 5')
+```
+
+**Wrong :**
+```python
+# Add num to a, print Number of num
+num = 2
+num = num + a
+if num == 5: print('Pattern is 5')
+```
   - Use of the information before including the coding script
 
-### Indentation
+## Indentation
   - Use spaces, not tabs
   - The indent size is 4 spaces
-  - Boolean expressions at the same nesting
-  - The level that spans multiple lines should have its operators on the left side of the line instead of the right side
-  - For bash scripting, there might be a pipelining (||) or chaining (&&), so it is separated by a backslash and the new line between statements
+
+**Right :**
+```python
+if num == 5:
+    print('Number is 5')
+```
+
+**Wrong :**
+```python
+if num == 5:
+  print('Number is 5')
+```
+
+  - Boolean expressions at the same nesting the level that spans multiple lines should have its operators on the left side of the line instead of the right side
+
+**Right :**
+```python
+if columnA == 1 
+    \ and columnB == 2 
+    \ and columnC == 3:
+    print(Correct!)
+```
+
+**Wrong :**
+```python
+if columnA == 1 and \
+   columnB == 2 and \
+   columnC == 3:
+    print(Correct!)
+```
   - Be careful not to add a blank line at the end of the source code
 
-### Spacing
-  - Do not place spaces around unary operators 
-  - Do not place spaces before comma and semicolon
+**Right :**
+```python
+if columnA == 1 
+    \ and columnB == 2 
+    \ and columnC == 3:
+    print(Correct!)
+```
+
+**Wrong :**
+```python
+if columnA == 1 and \
+   columnB == 2 and \
+   columnC == 3:
+    print(Correct!) [blank space]       
+```
+
+## Spacing
+  - Do not place spaces around unary operators
+
+**Right :**
+```python
+for(i=0; i<10; i++)
+{
+​    printf(i) 
+}
+```
+
+**Wrong :**
+```python
+for(i=0; i<10; i ++)
+{
+​    printf(i) 
+}     
+```
+ 
+  - Do not place spaces before comma and semicolon, colon
+
+**Right :**
+```python
+result = 0
+ 
+while(result < 3):
+    print(result)
+    result += 1
+```
+
+**Wrong :**
+```python
+result = 0
+ 
+while(result < 3) :
+    print(result)
+    result += 1   
+```
 
