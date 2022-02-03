@@ -9,7 +9,6 @@ In Mata Elang development, we have a minimum coding standard for developers to u
 - [Comments](#comments)
 - [Indentation](#indentation)
 - [Spacing](#spacing)
-- [License](#License)
 
 ## Declare
   - Be sure to declare variables and functions **at the beginning of the script**
