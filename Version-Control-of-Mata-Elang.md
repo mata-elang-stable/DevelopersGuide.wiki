@@ -1,6 +1,6 @@
+> # e.g) Ver 1.0
+> ## Ver MAJOR.MINOR.PATCH<.LABEL>
 
-> # Ver MAJOR.MINOR.PATCH<.LABEL>
-> ## e.g) Ver 1.0
 **The version number** of Mata Elang is decided by the following rule.
 | Element | Increment Rule | Who plans? |
 | :--: | :--: | :--: |
@@ -10,3 +10,5 @@
 | LABEL | Additional LABEL are available as extensions such as alpha, beta, pre-release, and so on. | Project |
 
  
+
+[>> Back to HOME](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki)
