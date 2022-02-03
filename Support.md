@@ -13,26 +13,18 @@ For the Long Term Support version, we do support according to the available vers
 - Snort version 2.9.15.1
 
 ## Defense Center
-### Collecting Data
-For the Long Term Support version, we do support according to the available versions of each requirement. Here is the Long Term Support Version for Collecting Data:
+For the Long Term Support version, we do support according to the available versions of each requirement. Here is the Long Term Support Version for Defense Center:
 
 - Linux Ubuntu Server version 18.04
-Kafka version included in confluent
-Zookeeper version included in confluent
-Mosquitto version 1.6.9
-Confluent version 5.4.0
+- Mosquitto version 1.6.9
+- Confluent version 5.4.0
+  - Kafka version included in confluent
+  - Zookeeper version included in confluent
 
-### Processing Data
-For the Long Term Support version, we do support according to the available versions of each requirement. Here is the Long Term Support Version for Processing Data:
-
-Linux Ubuntu Server version 18.04
-Java version 8
-Scala version 2.11
-Apache Spark version 2.3.4
-Apache Hadoop version 2.10.0
-
-### Storing Data
-For the Long Term Support version, we do support according to the available versions of each requirement. Here is the Long Term Support Version for Storing Data:
+- Java version 8
+- Scala version 2.11
+- Apache Spark version 2.3.4
+- Apache Hadoop version 2.10.0
 
 - Linux Ubuntu Server version 18.04
 - MongoDB version 4.2.3
@@ -40,8 +32,7 @@ For the Long Term Support version, we do support according to the available vers
 - Apache Hadoop version 2.10.0
 - Apache Cassandra version 3.11.6
 
-### Serving Data
-For the Long Term Support version, we do support according to the available versions of each requirement. Here is the Long Term Support Version for Serving Data:
-
 - Python version 3
 - NodeJs version 12.16.1 LTS
+
+[Back to HOME](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki)
