@@ -179,3 +179,6 @@ while(result < 3) :
     print(result)
     result += 1   
 ```
+
+
+[>> Back to HOME](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki)
