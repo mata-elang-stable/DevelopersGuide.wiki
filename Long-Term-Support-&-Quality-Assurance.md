@@ -7,7 +7,7 @@
 The quality of this OSS is managed under the project team according to **the following flow**.
 
 1. For _inquiries_ and _bug fix requests_, **the user** sends _a message_ to **a contact person**.
-2. **The contact person** will tell _the answer_ discussed in **the project** to **the user**.
+2. **The project** will tell _the answer_ discussed in **the project** to **the user**.
 
 ![image](https://user-images.githubusercontent.com/89955708/152481861-efc2ec5c-2d2e-4c98-8fab-c7d51c50d4d9.png)
 
