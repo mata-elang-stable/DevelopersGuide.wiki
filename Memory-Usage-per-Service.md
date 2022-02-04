@@ -1,4 +1,4 @@
-| Application | Memory usage of each component (unit G)|
+| Application | Minimum memory usage of each component (GB)|
 |:--:|:--:|
 | Ubuntu OS | 0.3 |
 | Mosquitto | 0.001 |
@@ -9,4 +9,4 @@
 | Kaspacoresystem (Spark) | 0.7 |
 | Dashboard | 0.3 |
 | Stevia | 0.2 |
-| Spark-submit (core, mem) | 2.1 |
+| Spark-submit (core 2, mem 2G) | 3.2 |
