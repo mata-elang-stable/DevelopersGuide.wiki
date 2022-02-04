@@ -1,10 +1,10 @@
-## Purpose
-
 ## Documents
 - [Developer's Guide](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki)
+> This document is a manual for people to participate in the development of Mata Elang
 - [Installation Guide](https://github.com/Mata-Elang-Stable/MataElang-Platform/wiki)
+> This document is a manual for people to install and use Mata Elang.
 
-## Procedure to Fix Documents
+## Procedure to Fix Documents by the Users
 1. For _inquiries_ and _requests_ of the documents, **the user** sends _a message_ to **a contact person**.
 2. **The contact person** will tell _the answer_ discussed in **the project** to **the user**.
 
