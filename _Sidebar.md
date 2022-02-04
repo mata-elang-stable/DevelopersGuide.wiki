@@ -28,4 +28,4 @@ Welcome to the Developer's Guide wiki!
 
 ## Manegement
 - [**Version Control of Mata Elang**](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki/Version-Control-of-Mata-Elang)
-[**Long Term Support & Quality Assurance**](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki/Long-Term-Support-&-Quality-Assurance)
+- [**Long Term Support & Quality Assurance**](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki/Long-Term-Support-&-Quality-Assurance)
