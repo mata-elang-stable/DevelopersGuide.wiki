@@ -1,9 +1,17 @@
-The quality of Mata Elang is managed under the project team according to **the following flow**.
+The quality of this OSS is managed under the project team according to **the following flow**.
 
-1) User discovers a bug and contacts a committer
-2) The committer reports the bug part to the project leader and decides to fix it within the project
-3) After modification, committer tests and guarantees quality
+1. For _inquiries_ and _bug fix requests_, **the user** sends _a message_ to **a contact person**.
+2. **The contact person** will tell _the answer_ discussed in **the project** to **the user**.
 
-![image](https://user-images.githubusercontent.com/89955708/152322288-5549649f-7c77-4a50-80a9-4ccc3def619a.png)
+![image](https://user-images.githubusercontent.com/89955708/152479340-2c92c8dd-c586-45b8-8369-18fa89ba1c40.png)
+
+In the case of **Bug Fix Request**, the following flow will be added：
+
+3. **The project** tells **the committer** _which part to fix_ was decided within the project.
+4. **The committers** work with **the project** to _modify and test the source codes_.
+
+![image](https://user-images.githubusercontent.com/89955708/152479292-a625303b-07b1-481e-920a-b4c0c073005c.png)
 
 [>> Back to HOME](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki)
+
+
