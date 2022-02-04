@@ -42,6 +42,6 @@ For the Long Term Support version, we do support according to the available vers
 ## Contact
 Here's the contact information when you found a bug in MataElang:
 
-See the page of [*Mata Elang Community*](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki/Overview#2-contact)
+See the detail of contact [*Mata Elang Community*](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki/Overview#2-contact)
 
 [>> Back to HOME](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki)
