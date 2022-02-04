@@ -7,6 +7,6 @@
 | Hadoop | 2 |
 | Kafka | 4.1 |
 | Spark | 0.7 |
-| KaspaCoresystem <br> (core 2, mem 2G) | 3.2 |
+| KaspaCoresystem <br> (core 2, mem 2G) | 16.0 <br> (3.2 × 5 Maximum number of concurrent jobs)|
 | Dashboard | 0.3 |
 | Stevia | 0.2 |
