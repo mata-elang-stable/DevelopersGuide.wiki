@@ -9,4 +9,4 @@
 | Kaspacoresystem (Spark) | 0.7 |
 | Dashboard | 0.3 |
 | Stevia | 0.2 |
-| Spark-submit (core 2, mem 2G) | 3.2 |
+| Spark-submit <br> (core 2, mem 2G) | 3.2 |
