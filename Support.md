@@ -1,8 +1,12 @@
 
-# Mata Elang LTS (Long Term Support) Version 1.0
-At present, Mata Elang is in version 1.0. It means we do not rule out the possibility that Mata Elang will make updates in various aspects. So, we will do Long Term Support with the conditions below:
+# Mata Elang LTS (Long Term Support)
 
-## Data Source
+- Once the stable version is released, we will continue the bug fix activity for at **least 24 months** (= the lifetime of the STABLE version).
+
+##  Version 1.0
+- At present, Mata Elang is in version 1.0. It means we do not rule out the possibility that Mata Elang will make updates in various aspects. So, we will do Long Term Support with the conditions below:
+
+### Data Source
 For the Long Term Support version, we do support according to the available versions of each requirement. Here is the Long Term Support Version for Data Source:
 
 - Linux Ubuntu Server version 18.04
@@ -12,7 +16,7 @@ For the Long Term Support version, we do support according to the available vers
 - Docker version 3
 - Snort version 2.9.15.1
 
-## Defense Center
+### Defense Center
 For the Long Term Support version, we do support according to the available versions of each requirement. Here is the Long Term Support Version for Defense Center:
 
 - Linux Ubuntu Server version 18.04
@@ -34,5 +38,10 @@ For the Long Term Support version, we do support according to the available vers
 
 - Python version 3
 - NodeJs version 12.16.1 LTS
+
+## Contact
+Here's the contact information when you found a bug in MataElang:
+
+See the page of [*Mata Elang Community*](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki/Overview#2-contact)
 
 [>> Back to HOME](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki)
