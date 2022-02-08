@@ -10,3 +10,5 @@
 | KaspaCoresystem <br> (core 2, mem 2G) | 16.0 <br> (3.2 × 5 Maximum number of concurrent jobs)|
 | Dashboard | 0.3 |
 | Stevia | 0.2 |
+
+[>> Back to HOME](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki)
