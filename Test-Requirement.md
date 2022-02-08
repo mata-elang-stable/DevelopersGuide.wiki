@@ -1,5 +1,5 @@
-# Test items
-This Mata Elang Stable is required to have same quality as industrial products. The Mata Elang Stable mainly consists of the combination of OSS software. Therefore, the following test items are required to be done by each **developer** and **committer**. 
+# Test Items
+This Mata Elang Stable is required to have the same quality as industrial products. The Mata Elang Stable mainly consists of the combination of OSS software. Therefore, the following test items are required to be done by each **developer** and **committer**. 
 
 - [1. Developer's Task](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki/Testing/#1-developers-task)
   - [1-1. Unit Test](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki/Testing/#1-1-unit-test)
