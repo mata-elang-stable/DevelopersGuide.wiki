@@ -5,7 +5,10 @@ The Developer's Guide is a manual for people to participate in the OSS developme
 Mata Elang was initialized as a private repository in 2018 by LabJarkom C307-Politeknik Elektronika Negeri Surabaya (R&D ver.). After that, a stable version of Mata Elnag, this repository, forked this was created to improve quality and put it into practical use as LONG TERM SUPPORT (LTS). _**Mata-Elang-Stable**_ is released as Open source software (OSS) jointly by _**PENS and UI, JICA**_.
 
 ## Mata Elang Community
+
 The community is the project committee as a management body. The following table shows the respective roles of the people in the MataElang community. 
+
+![image](https://user-images.githubusercontent.com/89955708/152941524-091270dc-474f-4c72-9ceb-52312e579e2e.png "Figure. Mata Elang Community")
 
 ### 1. Defining the roles of the people involved
 |  Name  |  Explanation  |
@@ -15,6 +18,7 @@ The community is the project committee as a management body. The following table
 |  Committers | - Having written access to the code repository​ <br> - Responsible for the quality assurance, documentation, and user support​ <br> - Having a signed agreement regarding intellectual property​  |
 |  Developers / Contributors  |  Contributing to the project in the form of code or documentation​  |
 |  Users  | Using a protected subnet which is monitored by Mata Elang |
+
 
 ### 2. Contact
 - ***
