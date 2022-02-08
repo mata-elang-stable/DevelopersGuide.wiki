@@ -16,6 +16,6 @@ The quality of this OSS is managed under the project team according to **the fol
 ## Contact
 Here's the contact information when you found a bug in the product:
 
-See the detail of contact [*Mata Elang Community*](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki/Overview#2-contact)
+See the detail of contact in [*Mata Elang Community*](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki/Overview#2-contact)
 
 [>> Back to HOME](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki)
