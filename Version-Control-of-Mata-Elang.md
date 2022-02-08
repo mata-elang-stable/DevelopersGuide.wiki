@@ -1,7 +1,7 @@
 > # e.g) Ver 1.0
 > ## Ver MAJOR.MINOR.PATCH<.LABEL>
 
-**The version number** of Mata Elang is decided by the following rule.
+**The version number** of Mata Elang is decided by the following rules.
 | Element | Increment Rule | Who plans? |
 | :--: | :--: | :--: |
 | MAJOR | When some significant changes are introduced. | Committee |
