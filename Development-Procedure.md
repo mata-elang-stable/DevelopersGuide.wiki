@@ -11,14 +11,14 @@ git checkout -b <BRANCH_NAME>
 ```
 ### Step3: Coding & Test
 - See the detail of Coding in the *[Coding Standards](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki/Coding-Standards)*
-- See the detail of Testing in the *[Testing](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki/Testing)*
+- See the detail of Test in the *[Teste Requirement](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki/Test-Requirement)*
 
 ### Step4: Commit
 ```
 git push --set-upstream origin <BRANCH_NAME>
 ```
 
-- Make sure to add a comment when you commit.
-- Please describe the changes in detail in the comments.
+- Make sure to add a comment when you commit
+- Please describe the changes in detail in the comments
 
 [>> Back to HOME](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki)
