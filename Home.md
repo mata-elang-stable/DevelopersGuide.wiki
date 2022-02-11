@@ -23,7 +23,7 @@ Welcome to the Developer's Guide wiki!
 - [**Coding Standards**](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki/Coding-Standards)
 - [**License**](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki/License) 
 
-## 4. Manegement
+## 4. Management
 - [**Version Control of Mata Elang**](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki/Version-Control-of-Mata-Elang)
 - [**Long Term Support & Quality Assurance**](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki/Long-Term-Support-&-Quality-Assurance)
 - [**Documentation Management**](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki/Documentation-Management)
