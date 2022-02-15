@@ -1,6 +1,6 @@
 ## Purpose of This Document
 
-The Developer's Guide is a guideline for those who want to participate the OSS development. The two clear objectives are, (1) _**to share the development procedure for smooth and efficient development**_, and (2) _**to understand the contents/structure of MataElang correctly and to make it clearer and more correct**_. This is to have a clear and correct analysis of the current situation and discovery of issues. It is desirable to have this guide to facilitate mutual understanding between participants and management, to make participation easy to join us, and to improve MataElang as a security system. 
+The Developer's Guide is a guideline for those who want to participate the OSS development. There are two clear objectives. (1) **to share the development procedure for efficient and quality oriented development**, and (2) **to understand the contents/structure of MataElang correctly and to make it clearer and more correct**. This is to have a clear and correct analysis of the current situation and discovery of issues. It is desirable to have this guide to facilitate mutual understanding between participants and management, to make participation easy to join us, and to improve MataElang as a security system. 
 
 ## Background
 
