@@ -1,6 +1,6 @@
 ## Purpose of This Document
 
-The Developer's Guide is a guideline for those who want to participate the OSS development. There are two clear objectives: (1) One is **to share the development procedure for efficient and quality oriented OSS development**, and (2) the another is **to help you understand Mata Elang specifications and its support community**. It is desirable to use this guide to facilitate mutual understanding between participants and community, to make easy to join us, and to improve Mata Elang as OSS product. 
+The Developer's Guide is a guideline for those who want to participate the OSS development. There are two clear objectives: (1) One is **to share the development procedure for efficient and quality oriented OSS development**, and (2) the another is **to help you understand Mata Elang specifications and its support community**. It is desirable to use this guide to facilitate mutual understanding between participants and community, to make easy to join the community, and to contribute of improvement of Mata Elang as OSS product.
 
 ## Background
 
