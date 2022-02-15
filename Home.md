@@ -1,11 +1,10 @@
 # Developer's Guide for Mata Elang 
 Welcome to the Developer's Guide wiki!
-<br>
 
-## 1. Overview
-- [**Purpose of This Document**](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki/Overview#purpose-of-this-document)
-- [**Background**](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki/Overview#background)
-- [**Mata Elang Community**](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki/Overview#mata-elang-community)  
+## 1. [Overview](https://github.com/mata-elang-stable/developersguide/wiki/overview)
+- [Purpose of This Document](https://github.com/mata-elang-stable/developersguide/wiki/overview#purpose-of-this-document)
+- [Background](https://github.com/mata-elang-stable/developersguide/wiki/overview#background)
+- [Mata Elang Community](https://github.com/mata-elang-stable/developersguide/wiki/overview#mata-elang-community)
 
 ## 2. System Overview
 - [**System Architecture**](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki/System-Architecture)
