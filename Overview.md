@@ -22,9 +22,4 @@ The community is the project committee as a management body. The following table
 |  Developers / Contributors  |  Contributing to the project in the form of code or documentation​  |
 |  Users  | Using a protected subnet which is monitored by Mata Elang |
 
-### 2. Contact
-
-- ***
-- ***
-
 [>> Back to HOME](https://github.com/mata-elang-stable/developersguide/wiki)
