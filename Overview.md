@@ -20,7 +20,7 @@ The purpose of "Mata Elang Stable version" is to provide IDS to those who need s
 
 ## Mata Elang Community
 
-The Mata Elang community is a society of Mata Elang committee, project and users.
+The Mata Elang community is a society of Mata Elang committee, the project and users.
 
 The committee is the management body of Mata Elang Stable version and has a responsibility of release planning, decision-making and public relations.
 
