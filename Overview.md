@@ -8,6 +8,9 @@ Mata Elang was initialized as a private repository in 2018 by LabJarkom C307 - P
 
 ## Mata Elang Community
 
+The Mata Elang community is a society of Mata Elang committee, developers and users.
+The committee is the management body of 
+
 The community is the project committee as a management body. The following table shows the respective roles of the people in the MataElang community. 
 
 ![image](https://user-images.githubusercontent.com/89955708/152941524-091270dc-474f-4c72-9ceb-52312e579e2e.png "Figure. Mata Elang Community")
