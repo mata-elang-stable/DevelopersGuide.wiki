@@ -4,7 +4,8 @@ The Developer's Guide is a guideline for those who want to participate the OSS d
 
 ## Background
 
-Mata Elang was initialized as a private repository in 2018 by LabJarkom C307 - PENS (Politeknik Elektronika Negeri Surabaya). In 2018, the Project for Human Resources Development for Cyber Security Professionals, which is implemented by UI (University of Indonesia) and JICA (Japan International Cooperation Agency) from 2019 to 2024, decided to develop Mata Elang having the same quality as the market product in cooperation with PENS. After that, a stable version of Mata Elang, this repository, forked this was created to improve quality and put it into practical use as LONG TERM SUPPORT (LTS). _**Mata-Elang-Stable**_ is released as Open source software (OSS) jointly by _**PENS and UI, JICA**_.
+Mata Elang was initialized as a private repository in 2018 by LabJarkom C307 - PENS (Politeknik Elektronika Negeri Surabaya). In 2018, the Project for Human Resources Development for Cyber Security Professionals, which is implemented by UI (University of Indonesia) and JICA (Japan International Cooperation Agency) from 2019 to 2024, decided to fork Mata Elang from the original and to develop Mata Elang having the same quality as the market product in cooperation with PENS. The forked version stored in this repository is called the "Mata Elang Stable version" and provides long-term support to users. On the other hand, the original version is called the "R&D version" to distinguish between them.
+After that, a stable version of Mata Elang, this repository, forked this was created to improve quality and put it into practical use as LONG TERM SUPPORT (LTS). _**Mata-Elang-Stable**_ is released as Open source software (OSS) jointly by _**PENS and UI, JICA**_.
 
 ## Mata Elang Community
 
