@@ -26,6 +26,8 @@ The committee is the management body of Mata Elang Stable version and has a resp
 
 The project as an implementation body consist of three roles; a project leader, committers and developers / contributors. The project leader has a responsibility of the active control of the project. Committers are in charge of quality assurance, documentation and user support. Developers / contributors are people who contribute to the project in various ways, such as programming, updating documents, and answering questions.
 
+Users are anyone who is interested in Mata Elang and who provides feedback to us.
+
 The community is the project committee as a management body. The following table shows the respective roles of the people in the MataElang community. 
 
 ![image](https://user-images.githubusercontent.com/89955708/152941524-091270dc-474f-4c72-9ceb-52312e579e2e.png "Figure. Mata Elang Community")
