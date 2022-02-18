@@ -8,8 +8,7 @@ Mata Elang was initialized as a private repository in 2018 by LabJarkom C307 - P
 
 ## Mata Elang Community
 
-The Mata Elang community is a society of Mata Elang committee, developers and users.
-The committee is the management body of Mata Elang Stable version is a desicion-maker of development Mata Elang, and release it to the target users and Promote the use of Mata Elang to relevant parties and support its deployment.
+The Mata Elang community is a society of Mata Elang committee, project and users. The committee is the management body of Mata Elang Stable version and has a responsibility of release planning, decision-making and public relations. The project as an implementation body consist of three roles; a project leader, committers and developers/contributors. The project leader has a responsibility of the active control of the project. The committers are in charge of quality assurance, documentation and user support. 
 
 The community is the project committee as a management body. The following table shows the respective roles of the people in the MataElang community. 
 
