@@ -4,6 +4,7 @@ Welcome to the Developer's Guide wiki!
 - [HOME](https://github.com/mata-elang-stable/developersguide/wiki)
 
 ## 1. [Overview](https://github.com/mata-elang-stable/developersguide/wiki/overview)
+
 - [Purpose of This Document](https://github.com/mata-elang-stable/developersguide/wiki/overview#purpose-of-this-document)
 - [Background](https://github.com/mata-elang-stable/developersguide/wiki/overview#background)
 - [Mata Elang Community](https://github.com/mata-elang-stable/developersguide/wiki/overview#mata-elang-community)
@@ -15,16 +16,17 @@ Welcome to the Developer's Guide wiki!
 - [**List of Port Numbers**](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki/list-of-port-numbers)   
 - [**Memory Usage per Service**](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki/Memory-Usage-per-Service)  
 
-## 3. Development  
-- [Development Policy](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki/Development-Policy)
-- [**Managing Source Code with Git**](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki/Managing-Source-Code-with-Git)  
-- [**Development Procedure**](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki/Development-Procedure)
-- [**Test Requirement**](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki/Test-Requirement)
-- [Precautions](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki/Precautions)
-- [**Coding Standards**](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki/Coding-Standards)
-- [**License**](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki/License) 
+## 3. Development
 
-## 4. Manegement
+- [Development Policy](https://github.com/mata-elang-stable/developersguide/wiki/development-policy)
+- [Managing Source Code with Git](https://github.com/mata-elang-stable/developersguide/wiki/managing-source-code-with-git)
+- [Development Procedure](https://github.com/mata-elang-stable/developersguide/wiki/development-procedure)
+- [Test Requirement](https://github.com/mata-elang-stable/developersguide/wiki/test-requirement)
+- [Precautions](https://github.com/mata-elang-stable/developersguide/wiki/precautions)
+- [Coding Standards](https://github.com/mata-elang-stable/developersguide/wiki/coding-standards)
+- [License](https://github.com/mata-elang-stable/developersguide/wiki/license)
+
+## 4. Management
 - [**Version Control of Mata Elang**](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki/Version-Control-of-Mata-Elang)
 - [**Long Term Support & Quality Assurance**](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki/Long-Term-Support-&-Quality-Assurance)
 - [**Documentation Management**](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki/Documentation-Management)
