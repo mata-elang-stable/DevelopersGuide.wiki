@@ -1,4 +1,4 @@
-# Developer's Guide for Mata Elang 
+# Developer's Guide
 
 Welcome to the Developer's Guide wiki!
 
