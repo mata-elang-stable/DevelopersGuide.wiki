@@ -28,18 +28,6 @@ The project as an implementation body consist of three roles; a project leader, 
 
 Users are anyone who is interested in Mata Elang and / or who provides feedback to us.
 
-The community is the project committee as a management body. The following table shows the respective roles of the people in the MataElang community. 
-
-![image](https://user-images.githubusercontent.com/89955708/152941524-091270dc-474f-4c72-9ceb-52312e579e2e.png "Figure. Mata Elang Community")
-
-### 1. Defining the roles of the people involved
-
-|  Name  |  Explanation  |
-| :----: | :----: |
-|  **UI-PENS Mata Elang Steering Committee​**  |  Develop a stable version of Mata Elang and release it to the target users.​ <br> Promote the use of Mata Elang to relevant parties and support its deployment.​ |
-| **Project Leader** | - Responsible for active control of the project​ <br> - Interface between the committee and the project, and has the accountability of the project​ |
-|  Committers | - Having written access to the code repository​ <br> - Responsible for the quality assurance, documentation, and user support​ <br> - Having a signed agreement regarding intellectual property​  |
-|  Developers / Contributors  |  Contributing to the project in the form of code or documentation​  |
-|  Users  | Using a protected subnet which is monitored by Mata Elang |
+![Community](https://user-images.githubusercontent.com/11935643/155065312-36dd23f9-fbb3-46a3-a393-da76e72aaba7.png)
 
 [>> Back to HOME](https://github.com/mata-elang-stable/developersguide/wiki)
