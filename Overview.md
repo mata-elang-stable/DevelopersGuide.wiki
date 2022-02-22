@@ -28,6 +28,6 @@ The project as an implementation body consist of three roles; a project leader, 
 
 Users are anyone who is interested in Mata Elang and / or who provides feedback to us.
 
-![Community](https://user-images.githubusercontent.com/11935643/155065312-36dd23f9-fbb3-46a3-a393-da76e72aaba7.png)
+![Community](https://user-images.githubusercontent.com/11935643/155065504-37d5740f-e203-45c4-bf45-c1acc136ceea.png)
 
 [>> Back to HOME](https://github.com/mata-elang-stable/developersguide/wiki)
