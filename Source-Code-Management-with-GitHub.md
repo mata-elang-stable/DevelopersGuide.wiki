@@ -19,13 +19,13 @@ Source : <a href="https://nvie.com/posts/a-successful-git-branching-model/"><i> 
 
 ## Each role of the branches is explained in the following table:
 
-| Branch Name | Roles | Derivation Source | Merge Destination |
+| Branch Name | Role | Derivation Source | Merge Destination |
 | --- | --- | --- | --- |
-| master | A branch to put the source that will be finally released. The origin of all support branches. | master | master |
-| develop | A branch to put the source under development** | **develop** | **develop,master** |
-| release | A branch to put the source will be released next | develop | develop, mater|
-| feature | A branch to put the source under development of new features | develop | develop |
-| bugfix | A branch to fix bugs in the source under development | develop | develop |
-| hotfix | A branch to fix bugs in public sources | master | develop, master |
+| master | A branch to put the released version. |  |   |
+| develop | A branch to store the developing source code | master | release |
+| release | A branch to put the version will be released next | develop | develop, mater |
+| feature-* | A branch to put the source under development of new features | develop | develop |
+| bugfix-* | A branch to fix bugs in the source under development | develop | develop |
+| hotfix-* | A branch to fix bugs in public sources | master | develop, master |
 
 [>> Back to HOME](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki)
