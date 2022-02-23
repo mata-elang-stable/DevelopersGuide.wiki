@@ -23,9 +23,10 @@ Source : <a href="https://nvie.com/posts/a-successful-git-branching-model/"><i> 
 | --- | --- | --- | --- |
 | master | A branch to put the released version. |  |   |
 | develop | A branch to store the developing source code | master | release |
-| release | A branch to put the version will be released next | develop | develop, mater |
-| feature-* | A branch to put the source under development of new features | develop | develop |
-| bugfix-* | A branch to fix bugs in the source under development | develop | develop |
-| hotfix-* | A branch to fix bugs in public sources | master | develop, master |
+| release | A branch to put the version to be released next | develop | develop, mater |
+| feature-* | A branch to put the source code for the development of new features | develop | develop |
+| bugfix-* | A branch to fix bugs of the developing version | develop | develop |
+| hotfix-* | A branch to fix bugs of the released version | master | develop, master |
 
-[>> Back to HOME](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki)
+[>> Back to HOME](https://github.com/mata-elang-stable/developersguide/wiki)
+
