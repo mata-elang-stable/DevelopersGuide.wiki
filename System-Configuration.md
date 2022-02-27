@@ -16,22 +16,22 @@ The minimum configuration is a configuration with **one sensor** and **one host 
 
 ### 1. Data Source
 
-| Requirement | Version / Model | Quantity | Notes |
-| --- | --- | :---: | --- |	
-| CPU | Intel Core 2 Duo | 1 |   |
-| Network | 1 GbE LAN | 2 |   |
-| RAM | 2 GB | 1 |   |
-| Hard Disk | 100 GB | 1 |   |		
-| OS | Ubuntu Server 18.04 | 1 |   |	
+| Requirement | Version / Model | Quantity |
+| --- | --- | :---: |
+| CPU | Intel Core 2 Duo | 1 |
+| Network | 1 GbE LAN | 2 |
+| RAM | 2 GB | 1 |
+| Hard Disk | 100 GB | 1 |
+| OS | Ubuntu Server 18.04 | 1 |
 
 ### 2. Defense Center and Serving Data
 
-| Requirement | Version / Model | Quantity | Notes |
-| --- | --- | :---: | --- |	
-| CPU | Intel Core i7 / Ryzen 7 | 1 |   |
-| Network | 1 GbE LAN | 1 |   |
-| RAM | 64 GB | 1 |   |
-| Hard Disk | 500 GB | 1 |   |			
-| OS | Ubuntu Server 18.04 | 1 |   |	
+| Requirement | Version / Model | Quantity |
+| --- | --- | :---: |
+| CPU | Intel Core i7 / Ryzen 7 | 1 |
+| Network | 1 GbE LAN | 1 |
+| RAM | 64 GB | 1 |
+| Hard Disk | 500 GB | 1 |
+| OS | Ubuntu Server 18.04 | 1 |
 
-[>> Back to HOME](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki/)
+[>> Back to HOME](https://github.com/mata-elang-stable/developersguide/wiki/)
