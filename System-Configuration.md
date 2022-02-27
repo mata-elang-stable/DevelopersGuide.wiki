@@ -19,17 +19,17 @@ The minimum configuration is a configuration with **one sensor** and **one host 
 | Requirement | Version / Model | Quantity | Notes |
 | --- | --- | :---: | --- |	
 | CPU | Intel Core 2 Duo or more | 1 |   |
-| LAN Card Interfaces | 1-gigabit ether or more	| 2 |   |
+| LAN Card Interfaces | 1 Gbps Ethernet or more | 2 |   |
 | RAM | 2 GB or more | 1 |   |
 | Hard Disk | 100 GB | 1 |   |		
-| OS | Linux Ubuntu Server 18.04 | 1 |   |	
+| OS | Ubuntu Server 18.04 | 1 |   |	
 
 ### 2. Defense Center and Serving Data
 
 | Requirement | Version / Model | Quantity | Notes |
 | --- | --- | :---: | --- |	
-| CPU | Intel Core i7 / Ryzen 7 or more | 1	|   |
-| LAN Card Interface | 1-gigabit ether or more | 2	|   |
+| CPU | Intel Core i7 / Ryzen 7 or more | 1 |   |
+| LAN Card Interface | 1 Gbps Ethernet or more | 1 |   |
 | RAM | 64 GB | 1 |   |
 | Hard Disk | 500 GB | 1 |   |			
 | OS | Ubuntu Server 18.04 | 1 |   |	
