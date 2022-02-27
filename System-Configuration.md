@@ -24,7 +24,7 @@ The minimum configuration is a configuration with **one sensor** and **one host 
 | Hard Disk | 100 GB | 1 |
 | OS | Ubuntu Server 18.04 | 1 |
 
-### 2. Defense Center and Serving Data
+### 2. Defense Center
 
 | Requirement | Version / Model | Quantity |
 | --- | --- | :---: |
