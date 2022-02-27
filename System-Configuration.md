@@ -18,9 +18,9 @@ The minimum configuration is a configuration with **one sensor** and **one host 
 
 | Requirement | Version / Model | Quantity | Notes |
 | --- | --- | :---: | --- |	
-| CPU | Intel Core 2 Duo or more | 1 |   |
-| LAN Card Interfaces | 1 Gbps Ethernet or more | 2 |   |
-| RAM | 2 GB or more | 1 |   |
+| CPU | Minimum Intel Core 2 Duo | 1 |   |
+| Network | Minimum 1 GbE LAN | 2 |   |
+| RAM | Minimum 2 GB | 1 |   |
 | Hard Disk | 100 GB | 1 |   |		
 | OS | Ubuntu Server 18.04 | 1 |   |	
 
@@ -28,8 +28,8 @@ The minimum configuration is a configuration with **one sensor** and **one host 
 
 | Requirement | Version / Model | Quantity | Notes |
 | --- | --- | :---: | --- |	
-| CPU | Intel Core i7 / Ryzen 7 or more | 1 |   |
-| LAN Card Interface | 1 Gbps Ethernet or more | 1 |   |
+| CPU | Minimum Intel Core i7 / Ryzen 7 | 1 |   |
+| Network | Minimum 1 GbE LAN | 1 |   |
 | RAM | 64 GB | 1 |   |
 | Hard Disk | 500 GB | 1 |   |			
 | OS | Ubuntu Server 18.04 | 1 |   |	
