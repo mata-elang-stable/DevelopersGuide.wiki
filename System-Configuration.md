@@ -13,25 +13,25 @@ The minimum configuration is a configuration with **one sensor** and **one host 
 
 
 ## Prerequisite for the Minimum Configuration
+
 ### 1. Data Source
-| Type |Requirements|Version/Model|Quantity|Notes|
-|:--:|:--:|:--:|:--:|:--:|	
-|**Hardware**|CPU	| Intel Core 2 Duo or more | 1	
-| - | LAN card interfaces | 1-gigabit ether or more	| 2	
-| - | RAM | 2GB or more	| 1	|
-| - | Hardisk | 100GB | 1 |		
-| **OS** | Linux Ubuntu Server |	18.04 | 1 | |	
+
+| Requirement | Version / Model | Quantity | Notes |
+| --- | --- | :---: | --- |	
+| CPU | Intel Core 2 Duo or more | 1 |   |
+| LAN Card Interfaces | 1-gigabit ether or more	| 2 |   |
+| RAM | 2 GB or more | 1 |   |
+| Hard Disk | 100 GB | 1 |   |		
+| OS | Linux Ubuntu Server 18.04 | 1 |   |	
 
 ### 2. Defense Center and Serving Data
 
-| Type | Requirements | Version / Model | Quantity | Notes |
-| --- | --- | --- | --- | --- |	
-| Hardware | CPU | Intel Core i7 / Ryzen 7 or more | 1	|   |
-| - | LAN Card Interface | 1-gigabit ether or more | 2	|   |
-| - | RAM | 32 GB | 1 |   |
-|-| Hard Disk | 500 GB | 1 |   |			
-| OS | Ubuntu Server | 18.04 | 1 |   |	
-
-
+| Requirement | Version / Model | Quantity | Notes |
+| --- | --- | :---: | --- |	
+| CPU | Intel Core i7 / Ryzen 7 or more | 1	|   |
+| LAN Card Interface | 1-gigabit ether or more | 2	|   |
+| RAM | 64 GB | 1 |   |
+| Hard Disk | 500 GB | 1 |   |			
+| OS | Ubuntu Server 18.04 | 1 |   |	
 
 [>> Back to HOME](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki/)
