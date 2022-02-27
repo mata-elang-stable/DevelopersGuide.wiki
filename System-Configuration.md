@@ -1,4 +1,5 @@
-## Minimum Configuration
+## Minimum Configurations
+
 The minimum configuration is a configuration with **one sensor** and **one host of defense center**.
 ![Figure1. Home](https://user-images.githubusercontent.com/89955708/151763682-5fbcc189-f2ff-4e2a-b1dc-127e90d30e18.png "Figure1")
 
@@ -11,8 +12,7 @@ The minimum configuration is a configuration with **one sensor** and **one host 
 
 **Figure2. Network Configuration Diagram**
 
-
-## Prerequisite for the Minimum Configuration
+## Specifications of Minimum Configuration
 
 ### 1. Data Source
 
@@ -20,8 +20,8 @@ The minimum configuration is a configuration with **one sensor** and **one host 
 | --- | --- | :---: |
 | CPU | Intel Core 2 Duo | 1 |
 | Network | 1 GbE LAN | 2 |
-| RAM | 2 GB | 1 |
-| Hard Disk | 100 GB | 1 |
+| Memory | 2 GB RAM | 1 |
+| Storage | 100 GB HDD | 1 |
 | OS | Ubuntu Server 18.04 | 1 |
 
 ### 2. Defense Center
@@ -30,8 +30,8 @@ The minimum configuration is a configuration with **one sensor** and **one host 
 | --- | --- | :---: |
 | CPU | Intel Core i7 / Ryzen 7 | 1 |
 | Network | 1 GbE LAN | 1 |
-| RAM | 64 GB | 1 |
-| Hard Disk | 500 GB | 1 |
+| Memory | 64 GB RAM | 1 |
+| Storage | 500 GB HDD | 1 |
 | OS | Ubuntu Server 18.04 | 1 |
 
 [>> Back to HOME](https://github.com/mata-elang-stable/developersguide/wiki/)
