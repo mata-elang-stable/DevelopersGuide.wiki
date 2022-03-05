@@ -1,5 +1,5 @@
 | Application | Minimum memory usage of each component (GB)|
-| --- | --- |
+| --- | :---: |
 | Ubuntu OS | 0.2 |
 | Snort | 0.8 |
 | Mosquitto | 0.001 |
