@@ -12,5 +12,8 @@
 | Java: OpenJDK | 8.312 | Oct. 2021 | May 2026 |
 | Docker Engine | 20.10.11 or later | Nov. 2021 |     |
 | Docker Compose | 1.17.1 | Nov. 2017 |     | 
+| Zabbix | 6.0.1 |   |   |
+| - MariaDB | 10.6.7 |   |   |
+| - Apache httpd | 2.4.29 |   |   |
 
 [>> Back to HOME](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki/) 
