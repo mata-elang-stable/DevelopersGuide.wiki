@@ -1,4 +1,4 @@
-| Application | Minimum memory usage of each component (GB)|
+| Application | Minimum Memory (GB) |
 | --- | :---: |
 | Ubuntu OS | 0.3 |
 | Snort | 0.8 |
