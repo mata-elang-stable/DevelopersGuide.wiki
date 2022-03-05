@@ -1,6 +1,6 @@
 | Application | Minimum memory usage of each component (GB)|
 | --- | :---: |
-| Ubuntu OS | 0.2 |
+| Ubuntu OS | 0.3 |
 | Snort | 0.8 |
 | Mosquitto | 0.001 |
 | Cassandra | 8.3 |
