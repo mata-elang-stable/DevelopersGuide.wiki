@@ -2,7 +2,7 @@
 | --- | :---: |
 | Ubuntu OS | 0.3 |
 | Snort | 0.8 |
-| Mosquitto | 0.001 |
+| Mosquitto | 0.003 |
 | Cassandra | 8.3 |
 | MongoDB | 0.06 |
 | Hadoop | 2 |
