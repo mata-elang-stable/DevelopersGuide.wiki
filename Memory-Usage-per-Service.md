@@ -4,7 +4,6 @@
 | Snort | 0.8 |
 | Mosquitto | 0.003 |
 | Cassandra | 8.0 |
-| MongoDB | 0.06 |
 | Hadoop | 2 |
 | Kafka | 4.1 |
 | Spark | 0.7 |
