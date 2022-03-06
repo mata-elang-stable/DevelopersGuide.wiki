@@ -5,11 +5,10 @@
 | Mosquitto | 0.003 |
 | Kafka | 4.7 |
 | Hadoop | 2.0 |
+| Cassandra | 8.0 |
 | Spark | 0.7 |
 | KaspaCore | 7.3 |
-| Cassandra | 8.0 |
-| Dashboard | 0.3 |
-| Stevia | 0.2 |
+| ELK | 2.2 |
 | Zabbix Server |      |
 | Zabbix Agent | 0.007 |
 
