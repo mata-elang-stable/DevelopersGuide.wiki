@@ -9,7 +9,7 @@
 | Spark | 0.7 |
 | KaspaCore | 7.3 |
 | ELK | 2.2 |
-| Zabbix Server |      |
+| Zabbix Server | 0.4 |
 | Zabbix Agent | 0.007 |
 
 [>> Back to HOME](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki)
