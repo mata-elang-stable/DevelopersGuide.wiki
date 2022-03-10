@@ -1,6 +1,6 @@
 | Application | Minimum Memory (GB) |
 | --- | :---: |
-| Ubuntu OS | 0.3 |
+| Ubuntu Server | 0.3 |
 | Snort | 0.8 |
 | Mosquitto | 0.003 |
 | Kafka | 4.7 |
