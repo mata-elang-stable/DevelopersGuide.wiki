@@ -8,7 +8,7 @@
 | Cassandra | 8.0 |
 | Spark | 0.7 |
 | KaspaCore | 7.3 |
-| ELK | 2.2 |
+| ELK | 3.7 |
 | Zabbix Server | 0.4 |
 | Zabbix Agent | 0.007 |
 
