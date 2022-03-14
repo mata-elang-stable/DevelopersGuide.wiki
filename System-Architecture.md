@@ -1,13 +1,9 @@
 ## System of Mata Elang
-- Mata Elang is an **_Intrusion Detection System (IDS)_** for the protected networks
-- **A defense center system** architecture for a cloud environment was developed to process and analyze gathering reports from the sensors in the different networks　(See *Figure 1.*)
-- **The sensors or base module**s are designed to run in the cloud computing environment. The sensors can be installed in the networks from the core module (central defense system) 
-
-**The system architecture diagram** of Mata Elang, including the defense center, the data source was described in the following _**Figure 1**_.
 
 ![Mata Elang](https://user-images.githubusercontent.com/11935643/156874133-a4cc472b-75ce-4cce-ba4a-d849cc547296.png)
 
 ## Detailed Explanation of Each Service
+
 | Group |  Service  |  Explanation  |
 | :----: | :----: | :----: |
 | Data Source | Snort | In this version of Mata Elang, the sensor use Snort™ as the core IDS engine. <br> Soon we plan to use various IDS engines e.g Suricata, Wazuh, etc. |
@@ -20,4 +16,4 @@
 | - | Kaspa Dashboard |A tool for displaying the data stored in Cassandra as a time-series graph.|
 | - | Stevia |A tool for displaying the data stored in MongoDB as a map.| 
 
-[>> Back to HOME](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki/)
+[>> Back to HOME](https://github.com/mata-elang-stable/developersguide/wiki/)
