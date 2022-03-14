@@ -10,7 +10,7 @@
 | Spark | Data processing in the Mata Elang system uses Apache Spark. The Apache Spark feature used in data processing is a streaming feature that can record and process data in live time. In streaming processing, a Spark will stream brokers to Kafka. |
 | Hadoop |Hadoop Distributed File System is used in Mata Elang. A large amount of data received from Spark that does not fit in the storage of one server is divided into several servers and managed.|
 | Cassandra | Cassandra is a database. The batch job process saves analytical data in Cassandra. |
-| ELK Dashboard |A tool for displaying the data stored in Cassandra as a time-series graph.|
-| Zabbix | A system for monitoring system resource and noticing alerts to administrators. |
+| ELK | A system for displaying the data stored in Cassandra as a time-series graph. |
+| Zabbix | A system for monitoring system resource and sending alerts to administrators. |
 
 [>> Back to HOME](https://github.com/mata-elang-stable/developersguide/wiki/)
