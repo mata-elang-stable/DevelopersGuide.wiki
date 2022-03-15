@@ -31,7 +31,7 @@ The minimum configuration is a configuration with **one sensor** and **one host 
 | CPU | Intel Core i7 / Ryzen 7 | 1 |
 | Network | 1 GbE LAN | 1 |
 | Memory | 64 GB RAM | 1 |
-| Storage | 500 GB HDD | 1 |
+| Storage | 500 GB SSD |2 |
 | OS | Ubuntu Server 18.04 | 1 |
 
 [>> Back to HOME](https://github.com/mata-elang-stable/developersguide/wiki/)
