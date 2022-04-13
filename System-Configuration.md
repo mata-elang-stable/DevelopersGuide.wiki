@@ -1,11 +1,11 @@
 ## Minimum Configurations
 
-The minimum configuration is a configuration with **one sensor** and **one host of defense center**.
-![Figure1. Home](https://user-images.githubusercontent.com/89955708/151763682-5fbcc189-f2ff-4e2a-b1dc-127e90d30e18.png "Figure1")
+The minimum configuration of the system is a set of one  "sensor" and one "defense center".
 
-**Figure 1. System Architecture Diagram**
+![Mata Elang](https://user-images.githubuserconte
 
 ## Network Configuration
+
 **Figure 2.** shows the common topology with two switches and one PC for the defense center. At a minimum use of the configuration, we only use one sensor to monitor the private network. In this case, the sensor is placed in a different network address with the defense center.
 
 ![Figure2. Network Configuration](https://user-images.githubusercontent.com/89955708/151764025-e08f7919-e066-49ef-a5c7-38be9d645d8a.png "Figure2")
