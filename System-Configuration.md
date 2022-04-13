@@ -14,7 +14,7 @@ The minimum configuration of the system is a set of one  "sensor" and one "defen
 
 ### 1. Data Source
 
-| Requirement | Version / Model | Quantity |
+| Item | Specification | Quantity |
 | --- | --- | :---: |
 | CPU | Intel Core 2 Duo | 1 |
 | Network | 1 GbE LAN | 2 |
@@ -24,7 +24,7 @@ The minimum configuration of the system is a set of one  "sensor" and one "defen
 
 ### 2. Defense Center
 
-| Requirement | Version / Model | Quantity |
+| Item | Specification | Quantity |
 | --- | --- | :---: |
 | CPU | Intel Core i7 / Ryzen 7 | 1 |
 | Network | 1 GbE LAN | 1 |
