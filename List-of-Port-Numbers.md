@@ -55,16 +55,16 @@ Range: public = external publishing, docker = valid only within Docker, local = 
 
 ## 2.3 Spark & KaspaCore
 
-![Spark](https://user-images.githubusercontent.com/11935643/145717374-763e99e8-60bf-4450-a69f-30975562235d.png)
+![Spark](https://user-images.githubusercontent.com/11935643/163191955-0f1e8d6a-4669-4cd7-a605-eed8275181a1.png)
 
 | Domain | Product | Service | Range | Port | Remarks |
 | --- | --- | --- | --- | --- | --- |
-| Host | Spark |Spark Master | local | 7077 |   |	
+| Host | Spark |Spark Master | local | 7077 |   |
 | Host | Spark | Spark Master WEB UI | public | 8080 | WEB UI |
-| Host | Spark | Spark Worker | public | random |   |	
+| Host | Spark | Spark Worker | public | random |   |
 | Host | Spark | Spark Worker WEB UI | public | 8084 | WEB UI, The default port is 8081. However, 8084 is set because 8081 to 8083 were occupied by others. |
 | Host | Spark | Spark Application WEB UI | public | 4040, 4041, … | WEB UI, In case multiple application are running on the same host |
-| Host | Spark | Spark Driver | public | random |   |	
+| Host | Spark | Spark Driver | public | random |   |
 
 Range: public = external publishing, docker = valid only within Docker, local = valid only on localhost
 
