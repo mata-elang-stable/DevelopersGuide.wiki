@@ -8,9 +8,7 @@ The minimum configuration of the system is a set of one  "sensor" and one "defen
 
 **Figure 2.** shows the common topology with two switches and one PC for the defense center. At a minimum use of the configuration, we only use one sensor to monitor the private network. In this case, the sensor is placed in a different network address with the defense center.
 
-![Figure2. Network Configuration](https://user-images.githubusercontent.com/89955708/151764025-e08f7919-e066-49ef-a5c7-38be9d645d8a.png "Figure2")
-
-**Figure2. Network Configuration Diagram**
+![Network Configuration](https://user-images.githubusercontent.com/11935643/163120831-2f985cbc-1f27-46e6-a31e-fbfdfc7b5747.png)
 
 ## Specifications of Minimum Configuration
 
