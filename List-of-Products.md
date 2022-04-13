@@ -1,4 +1,4 @@
-| Product | Version | Release | End of Support / Life | 
+| Product | Version | Release | End of Support | 
 | --- | --- | --- | --- |
 | OS: Ubuntu | 18.04.6 LTS | Sep. 2021 | Apr. 2023 |
 | Snort | 2.9.19 | Dec. 2021 |     |
