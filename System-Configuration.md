@@ -6,7 +6,7 @@ The minimum configuration of the system is a set of one pc for "Sensor" and one 
 
 ## Network Configuration
 
-The following figure shows the common network topology with one firewall and one server for the defense center. At a minimum use of the configuration, we only use one sensor to monitor the private network. In this case, the sensor is placed in a different network address with the defense center.
+The following figure shows the common network topology with one firewall and one server for "Defense Center". At a minimum use of the configuration, we only use one sensor to monitor the private network. In this case, the sensor is placed in a different network address with the defense center.
 
 ![Network Configuration](https://user-images.githubusercontent.com/11935643/163120831-2f985cbc-1f27-46e6-a31e-fbfdfc7b5747.png)
 
