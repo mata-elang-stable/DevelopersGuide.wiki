@@ -11,7 +11,7 @@
 | Java: OpenJDK | 8.312 | Oct. 2021 | May 2026 |
 | Docker Engine | 20.10.11 or later | Nov. 2021 |     |
 | Docker Compose | 1.17.1 | Nov. 2017 |     | 
-| ELK | 8.0.0 | Feb. 2022 |   |
+| ELK | 8.0.0 | Feb. 2022 | Aug. 2023 |
 | - Docker Compose | 1.29.2 | May 2021 |     | 
 | Zabbix | 6.0.1 | Mar. 2022 | Feb. 2027 |
 | - MariaDB | 10.6.7 | Feb. 2022 | Jul. 2026 |
