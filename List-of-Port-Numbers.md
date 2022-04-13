@@ -74,15 +74,6 @@ Range: public = external publishing, docker = valid only within Docker, local = 
 
 | Domain | Product | Service | Range | Port | Remarks |
 | --- | --- | --- | --- | --- | --- |
-| Host | Hadoop YARN | Resource Manager WEB UI | public | 8089 | WEB UI |
-| Host | Hadoop YARN | Node Manager WEB UI | public | 8042 | WEB UI |
-| Host | Hadoop YARN | Capacity Scheduler | public | 8030 |   |	
-| Host | Hadoop YARN | Resource Tracker | public | 8031 |   |	
-| Host | Hadoop YARN | Resource Localization | public | 8040 |   |	
-| Host | Hadoop YARN | Node Manager | public | random |   |	
-| Host | Hadoop YARN | Resource Manager | local | 8032 |   |	
-| Host | Hadoop YARN | Admin Interface | public | 8033 |   |	
-| Host | Hadoop MapReduce | MapReduce | public | 13562 |   |	
 | Host | HDFS |	NameNode WEB UI | public | 9870 | WEB UI |
 | Host | HDFS | DataNode WEB UI | public | 9864 | WEB UI |
 | Host | HDFS | NameNode | public | 9000 |   |	
