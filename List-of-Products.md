@@ -14,7 +14,7 @@
 | ELK |   |   |   |
 | - Docker Compose | 1.29.2 | May 2021 |     | 
 | Zabbix | 6.0.1 | Mar. 2022 | Feb. 2027 |
-| - MariaDB | 10.6.7 | Feb. 2022 |   |
+| - MariaDB | 10.6.7 | Feb. 2022 | Jul. 2026 |
 | - Apache HTTP Server | 2.4.29 | Oct. 2017 |   |
 
 [>> Back to HOME](https://github.com/mata-elang-stable/developersguide/wiki/) 
