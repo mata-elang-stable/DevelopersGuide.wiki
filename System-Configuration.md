@@ -1,12 +1,12 @@
 ## Minimum Configurations
 
-The minimum configuration of the system is a set of one "Sensor" and one "Defense Center".
+The minimum configuration of the system is a set of one pc for "Sensor" and one server for "Defense Center".
 
 ![Mata Elang](https://user-images.githubusercontent.com/11935643/156874133-a4cc472b-75ce-4cce-ba4a-d849cc547296.png)
 
 ## Network Configuration
 
-**Figure 2.** shows the common topology with two switches and one PC for the defense center. At a minimum use of the configuration, we only use one sensor to monitor the private network. In this case, the sensor is placed in a different network address with the defense center.
+The following figure shows the common network topology with one firewall and one server for the defense center. At a minimum use of the configuration, we only use one sensor to monitor the private network. In this case, the sensor is placed in a different network address with the defense center.
 
 ![Network Configuration](https://user-images.githubusercontent.com/11935643/163120831-2f985cbc-1f27-46e6-a31e-fbfdfc7b5747.png)
 
