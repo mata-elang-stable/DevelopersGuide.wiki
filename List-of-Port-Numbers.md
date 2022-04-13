@@ -80,7 +80,6 @@ Range: public = external publishing, docker = valid only within Docker, local = 
 | Host | HDFS | DataNode for Data Transfer | public | 9866 |   |	
 | Host | HDFS | DataNode for IPC | public | 9867 |   |	
 | Host | HDFS | Secondary NameNode WEB UI | public | 9868 | WEB UI |
-| Host | HDFS | DataNode Proxy | local | random |   |	
 
 Range: public = external publishing, docker = valid only within Docker, local = valid only on localhost
 
