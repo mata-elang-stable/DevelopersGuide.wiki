@@ -43,7 +43,6 @@ Range: public = external publishing, docker = valid only within Docker, local = 
 | --- | --- | --- | --- | --- | --- |
 | Docker | Kafka Broker | Kafka Broker | public | 9092 |   |	
 | Docker | Kafka Broker | Kafka Broker | docker | 29092 |   |
-| Docker | Kafka Broker | REST API | docker | 8090 |   |	
 | Docker | Kafka Broker | JMX | public | 9101 |   |	
 | Docker | Schema Registry | Schema Registry | public | 8081 |   |	
 | Docker | Kafka Connect | Kafka Connect | public | 8083 |   |	
@@ -51,7 +50,6 @@ Range: public = external publishing, docker = valid only within Docker, local = 
 | Docker | KSQL Server | KSQL Server | public | 8088 |   |	
 | Docker | Control Center | Control Center | public | 9021 | WEB UI |	
 | Docker | ZooKeeper | ZooKeeper | public | 2181 |   |	
-| Docker | ZooKeeper | Admin Server | docker | 8080 |   |	
 
 Range: public = external publishing, docker = valid only within Docker, local = valid only on localhost
 
