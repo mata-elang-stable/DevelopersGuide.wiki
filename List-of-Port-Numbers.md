@@ -60,12 +60,10 @@ Range: public = external publishing, docker = valid only within Docker, local = 
 | Domain | Product | Service | Range | Port | Remarks |
 | --- | --- | --- | --- | --- | --- |
 | Host | Spark |Spark Master | local | 7077 |   |	
-| Host | Spark | Spark Master REST API | local | 6066 |   |	
 | Host | Spark | Spark Master WEB UI | public | 8080 | WEB UI |
 | Host | Spark | Spark Worker | public | random |   |	
 | Host | Spark | Spark Worker WEB UI | public | 8084 | WEB UI, The default port is 8081. However, 8084 is set because 8081 to 8083 were occupied by others. |
-| Host | Spark | Spark Application WEB UI | public | 4040 | WEB UI
-| Host | Spark | Spark Application WEB UI | public | 4041,… | WEB UI, In case multiple application are running on the same host |
+| Host | Spark | Spark Application WEB UI | public | 4040, 4041, … | WEB UI, In case multiple application are running on the same host |
 | Host | Spark | Spark Driver | public | random |   |	
 
 Range: public = external publishing, docker = valid only within Docker, local = valid only on localhost
