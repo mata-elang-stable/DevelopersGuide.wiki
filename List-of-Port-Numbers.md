@@ -5,7 +5,7 @@
   - [2.2 Confluent Platform (Kafka)](#22-confluent-platform-kafka)
   - [2.3 Spark & KaspaCore](#23-spark--kaspacore)
   - [2.4 Hadoop](#24-hadoop)
-  - [2.5 Cassandra & MongoDB](#25-cassandra--mongodb)
+  - [2.5 Cassandra](#25-cassandra)
   - [2.6 Dashboard (Kaspa & Stevia)](#26-dashboard-kaspa--stevia)
   - [2.7 ELK (Elasticsearch, Logstash & Kibana)](#27-elk-elasticsearch-logstash--kibana)
 
@@ -83,17 +83,16 @@ Range: public = external publishing, docker = valid only within Docker, local = 
 
 Range: public = external publishing, docker = valid only within Docker, local = valid only on localhost
 
-## 2.5 Cassandra & MongoDB
+## 2.5 Cassandra
 
-![Cassandra](https://user-images.githubusercontent.com/11935643/145719254-68059d88-b7a7-4aaf-941a-91a97488a3f3.png)
+![Cassandra](https://user-images.githubusercontent.com/11935643/156877883-49d5f8d0-adf2-45b2-a038-172c4339aa90.png)
 
 | Domain | Product | Service | Range | Port | Remarks |
 | --- | --- | --- | --- | --- | --- |
-| Host | Cassandra | Cassandra | public | 9042 |   |	
-| Host | Cassandra | Cassandra Storage | local | 7000 |   |	
-| Host | Cassandra | JMX | local | 7199 |   |	
+| Host | Cassandra | Cassandra | public | 9042 |   |
+| Host | Cassandra | Cassandra Storage | local | 7000 |   |
+| Host | Cassandra | JMX | local | 7199 |   |
 | Host | Cassandra | JMX | local | random |   |	
-| Host | MongoDB | MongoDB | public | 27017 |   |	
 
 Range: public = external publishing, docker = valid only within Docker, local = valid only on localhost
 
