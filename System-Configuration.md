@@ -1,6 +1,6 @@
 ## Minimum Configurations
 
-The minimum configuration of the system is a set of one  "sensor" and one "defense center".
+The minimum configuration of the system is a set of one "Sensor" and one "Defense Center".
 
 ![Mata Elang](https://user-images.githubusercontent.com/11935643/156874133-a4cc472b-75ce-4cce-ba4a-d849cc547296.png)
 
