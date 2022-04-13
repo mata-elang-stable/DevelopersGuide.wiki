@@ -70,7 +70,7 @@ Range: public = external publishing, docker = valid only within Docker, local = 
 
 ## 2.4 Hadoop
 
-![Hadoop](https://user-images.githubusercontent.com/11935643/147688172-323ad24f-173b-48c8-9bb8-570ebe3b7244.png)
+![Hadoop](https://user-images.githubusercontent.com/11935643/163193454-e5e3ec59-0ab4-4525-bdc8-0db09279955c.png)
 
 | Domain | Product | Service | Range | Port | Remarks |
 | --- | --- | --- | --- | --- | --- |
