@@ -6,8 +6,7 @@
   - [2.3 Spark & KaspaCore](#23-spark--kaspacore)
   - [2.4 Hadoop](#24-hadoop)
   - [2.5 Cassandra](#25-cassandra)
-  - [2.6 Dashboard (Kaspa & Stevia)](#26-dashboard-kaspa--stevia)
-  - [2.7 ELK (Elasticsearch, Logstash & Kibana)](#27-elk-elasticsearch-logstash--kibana)
+  - [2.6 ELK (Elasticsearch, Logstash & Kibana)](#27-elk-elasticsearch-logstash--kibana)
 
 # 1. Sensor
 
@@ -96,20 +95,7 @@ Range: public = external publishing, docker = valid only within Docker, local = 
 
 Range: public = external publishing, docker = valid only within Docker, local = valid only on localhost
 
-## 2.6 Dashboard (Kaspa & Stevia)
-
-![Dashboard](https://user-images.githubusercontent.com/11935643/145719251-e64ca3d1-34ad-4fad-8041-ef16c8c77517.png)
-
-| Domain | Product | Service | Range | Port | Remarks |
-| --- | --- | --- | --- | --- | --- |
-| Host | Kaspa | kaspaclient | public | 8800 | WEB UI, Port mapping to kaspaclient:5000 |
-| Docker | Kaspa | kaspaservices | docker | 5000 |   |	
-| Docker | Kaspa | kaspaclient | docker | 5000 |   |
-| Host | Stevia	| Stevia | public | 1228 | WEB UI |
-
-Range: public = external publishing, docker = valid only within Docker, local = valid only on localhost
-
-## 2.7 ELK (Elasticsearch, Logstash & Kibana)
+## 2.6 ELK (Elasticsearch, Logstash & Kibana)
 
 [ELK]
 
@@ -122,4 +108,4 @@ Range: public = external publishing, docker = valid only within Docker, local = 
 
 Range: public = external publishing, docker = valid only within Docker, local = valid only on localhost
 
-[>> Back to HOME](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki/)
+[>> Back to HOME](https://github.com/mata-elang-stable/developersguide/wiki/)
