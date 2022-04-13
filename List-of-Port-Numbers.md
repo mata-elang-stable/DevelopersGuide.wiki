@@ -3,7 +3,7 @@
 - [2. Defense Center](#2-defense-center)
   - [2.1 MQTT (Mosquitto)](#21-mqtt-mosquitto)
   - [2.2 Confluent Platform (Kafka)](#22-confluent-platform-kafka)
-  - [2.3 Spark](#23-spark)
+  - [2.3 Spark & KaspaCore](#23-spark--kaspacore)
   - [2.4 Hadoop](#24-hadoop)
   - [2.5 Cassandra & MongoDB](#25-cassandra--mongodb)
   - [2.6 Dashboard (Kaspa & Stevia)](#26-dashboard-kaspa--stevia)
@@ -53,7 +53,7 @@ Range: public = external publishing, docker = valid only within Docker, local = 
 
 Range: public = external publishing, docker = valid only within Docker, local = valid only on localhost
 
-## 2.3 Spark
+## 2.3 Spark & KaspaCore
 
 ![Spark](https://user-images.githubusercontent.com/11935643/145717374-763e99e8-60bf-4450-a69f-30975562235d.png)
 
