@@ -120,7 +120,7 @@ Range: public = external publishing, docker = valid only within Docker, local = 
 | HOST | Zabbix | Agent | public | 10050 |     |
 | HOST | Zabbix | Server | public | 10051 |     |
 | HOST | MariaDB | MariaDB | local | 3306 |     |
-| HOST | Apache Httpd | Httpd | public | 80 | WEB UI |
+| HOST | Apache HTTP | HTTP | public | 80 | WEB UI |
 
 Range: public = external publishing, docker = valid only within Docker, local = valid only on localhost
 
