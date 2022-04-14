@@ -7,6 +7,7 @@
   - [2.4 Hadoop](#24-hadoop)
   - [2.5 Cassandra](#25-cassandra)
   - [2.6 ELK (Elasticsearch, Logstash & Kibana)](#26-elk-elasticsearch-logstash--kibana)
+  - [2.7 Zabbix](#27-zabbix)
 
 # 1. Sensor
 
@@ -107,6 +108,19 @@ Range: public = external publishing, docker = valid only within Docker, local = 
 | Docker | Logstash | TCP Input | public | 5000 |     |
 | Docker | Logstash | Beats Input | public | 5044 |     |
 | Docker | Kibana | Kibana | public | 5601 | WEB UI |
+
+Range: public = external publishing, docker = valid only within Docker, local = valid only on localhost
+
+## 2.7 Zabbix
+
+[Zabbix]
+
+| Domain | Product | Service | Range | Port | Remarks |
+| --- | --- | --- | --- | --- | --- |
+| HOST | Zabbix | Agent | public | 10050 |     |
+| HOST | Zabbix | Server | public | 10051 |     |
+| HOST | MariaDB | MariaDB | local | 3306 |     |
+| HOST | Apache Httpd | Httpd | public | 80 | WEB UI |
 
 Range: public = external publishing, docker = valid only within Docker, local = valid only on localhost
 
