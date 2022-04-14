@@ -98,7 +98,7 @@ Range: public = external publishing, docker = valid only within Docker, local = 
 
 ## 2.6 ELK (Elasticsearch, Logstash & Kibana)
 
-[ELK]
+![ELK](https://user-images.githubusercontent.com/11935643/163314285-5c9dde0a-dc80-451e-aa10-b0d87af6f6da.png)
 
 | Domain | Product | Service | Range | Port | Remarks |
 | --- | --- | --- | --- | --- | --- |
