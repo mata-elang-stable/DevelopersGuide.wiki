@@ -46,6 +46,7 @@
 | Cassandra | 8.0 |
 | Zabbix Agent | 0.007 |
 | Total | 8.4 |
+| Recommended | 16.0 |
 
 ### Dashboard
 
