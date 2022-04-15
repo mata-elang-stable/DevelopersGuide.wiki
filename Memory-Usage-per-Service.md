@@ -1,4 +1,4 @@
-| Application | Minimum Memory (GB) |
+| Service | Minimum Memory (GB) |
 | --- | :---: |
 | Ubuntu Server | 0.3 |
 | Snort | 0.8 |
