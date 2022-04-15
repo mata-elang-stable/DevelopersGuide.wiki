@@ -14,7 +14,7 @@ Welcome to the Developer's Guide wiki!
 - [System Configuration](https://github.com/mata-elang-stable/developersguide/wiki/system-configuration)
 - [List of Products](https://github.com/mata-elang-stable/developersguide/wiki/list-of-products)
 - [List of Port Numbers](https://github.com/mata-elang-stable/developersguide/wiki/list-of-port-numbers)   
-- [**Memory Usage per Service**](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki/Memory-Usage-per-Service)  
+- [Memory Usage per Service](https://github.com/mata-elang-stable/developersguide/wiki/Memory-Usage-per-Service)  
 
 ## 3. Development
 
