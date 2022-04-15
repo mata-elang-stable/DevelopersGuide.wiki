@@ -57,5 +57,6 @@
 | Zabbix Server | 0.4 |
 | Zabbix Agent | 0.007 |
 | Total | 4.5 |
+| Recommended | 8.0 |
 
 [>> Back to HOME](https://github.com/mata-elang-stable/developersguide/wiki)
