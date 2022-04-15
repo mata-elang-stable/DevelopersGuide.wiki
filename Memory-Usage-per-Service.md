@@ -22,6 +22,7 @@
 | Snort | 0.8 |
 | Zabbix Agent | 0.007 |
 | Total | 1.2 |
+| Recommended | 2.0 |
 
 ### Defense Center
 
@@ -35,6 +36,7 @@
 | KaspaCore | 7.3 |
 | Zabbix Agent | 0.007 |
 | Total | 15.1 |
+| Recommended | 32.0 |
 
 ### Database
 
