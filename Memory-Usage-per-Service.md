@@ -12,7 +12,7 @@
 | Zabbix Server | 0.4 |
 | Zabbix Agent | 0.007 |
 
-## An example of system configuration
+## Example of System Configuration
 
 ### Sensor
 
