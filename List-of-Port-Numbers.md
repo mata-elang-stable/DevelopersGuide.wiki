@@ -113,7 +113,7 @@ Range: public = external publishing, docker = valid only within Docker, local = 
 
 ## 2.7 Zabbix
 
-[Zabbix]
+![Zabbix](https://user-images.githubusercontent.com/11935643/163511925-3fc882df-ac92-4995-b869-d5a4f993f318.png)
 
 | Domain | Product | Service | Range | Port | Remarks |
 | --- | --- | --- | --- | --- | --- |
