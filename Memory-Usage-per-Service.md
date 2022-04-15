@@ -31,14 +31,28 @@
 | Mosquitto | 0.003 |
 | Kafka | 4.7 |
 | Hadoop | 2.0 |
-| Cassandra | 8.0 |
 | Spark | 0.7 |
 | KaspaCore | 7.3 |
 | Zabbix Agent | 0.007 |
-| Total | 23.1 |
+| Total | 15.1 |
 
+### Database
+
+| Service | Memory (GB) |
+| --- | :---: |
+| Ubuntu Server | 0.3 |
+| Cassandra | 8.0 |
+| Zabbix Agent | 0.007 |
+| Total | 8.4 |
+
+### Dashboard
+
+| Service | Memory (GB) |
+| --- | :---: |
+| Ubuntu Server | 0.3 |
 | ELK | 3.7 |
 | Zabbix Server | 0.4 |
-
+| Zabbix Agent | 0.007 |
+| Total | 4.5 |
 
 [>> Back to HOME](https://github.com/mata-elang-stable/developersguide/wiki)
