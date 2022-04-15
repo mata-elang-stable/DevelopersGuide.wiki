@@ -1,4 +1,4 @@
-## Minimum Configurations
+## Minimum Configuration
 
 The minimum configuration of the system is a set of one pc for "Sensor" and one server for "Defense Center".
 
