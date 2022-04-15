@@ -12,4 +12,19 @@
 | Zabbix Server | 0.4 |
 | Zabbix Agent | 0.007 |
 
-[>> Back to HOME](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki)
+## Proposed System configuration
+
+| Service | Minimum Memory (GB) |
+| --- | :---: |
+| Ubuntu Server | 0.3 |
+| Snort | 0.8 |
+| Zabbix Agent | 0.007 |
+| Total | 1.2 |
+
+### Sensor
+
+### Defense Center
+
+
+
+[>> Back to HOME](https://github.com/mata-elang-stable/developersguide/wiki)
