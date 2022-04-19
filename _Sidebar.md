@@ -24,7 +24,6 @@ Welcome to the Developer's Guide wiki!
 - [Source Code Management with GitHub](https://github.com/mata-elang-stable/developersguide/wiki/source-code-management-with-github)
 - [Development Procedure](https://github.com/mata-elang-stable/developersguide/wiki/development-procedure)
 - [Test Requirement](https://github.com/mata-elang-stable/developersguide/wiki/test-requirement)
-- [Precautions](https://github.com/mata-elang-stable/developersguide/wiki/precautions)
 - [Coding Standards](https://github.com/mata-elang-stable/developersguide/wiki/coding-standards)
 - [License](https://github.com/mata-elang-stable/developersguide/wiki/license)
 
