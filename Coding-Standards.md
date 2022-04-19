@@ -1,8 +1,9 @@
-## Purpose
 The Mata Elang source code consists of several programming and scripting languages.
-In Mata Elang development, we have a minimum coding standard for developers to understand the source code.
+
+In Mata Elang development, there are minimal coding standards to improve and maintain software quality and maintainability.
 
 ## Cording Styles
+
 - [Declare](#declare)
 - [Names](#names)
 - [Line breaking](#linebreaking)
