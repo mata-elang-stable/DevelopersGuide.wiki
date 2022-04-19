@@ -168,7 +168,7 @@ i++;
 **Bad:**
 ```java
 i ++;
-``
+```
 
 - Do not place spaces before comma and semicolon, colon
 
