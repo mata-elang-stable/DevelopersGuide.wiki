@@ -179,13 +179,13 @@ if columnA == 1 and \
 - Do not place spaces around unary operators
 
 **Good:**
-```python
-i++
+```java
+i++;
 ```
 
 **Bad:**
-```python
-i ++
+```java
+i ++;
 ``
 
 - Do not place spaces before comma and semicolon, colon
