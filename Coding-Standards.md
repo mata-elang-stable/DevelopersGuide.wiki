@@ -156,24 +156,6 @@ if columnA == 1 and \
     print(Correct!)
 ```
 
-- Be careful not to add a blank line at the end of the source code
-
-**Right :**
-```python
-if columnA == 1 
-    \ and columnB == 2 
-    \ and columnC == 3:
-    print(Correct!)
-```
-
-**Wrong :**
-```python
-if columnA == 1 and \
-   columnB == 2 and \
-   columnC == 3:
-    print(Correct!) [blank space]       
-```
-
 ## Spacing
 
 - Do not place spaces around unary operators
@@ -190,7 +172,7 @@ i ++;
 
 - Do not place spaces before comma and semicolon, colon
 
-**Right :**
+**Good:**
 ```python
 result = 0
  
@@ -199,7 +181,7 @@ while(result < 3):
     result += 1
 ```
 
-**Wrong :**
+**Bad:**
 ```python
 result = 0
  
@@ -208,5 +190,4 @@ while(result < 3) :
     result += 1   
 ```
 
-
-[>> Back to HOME](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki)
+[>> Back to HOME](https://github.com/mata-elang-stable/developersguide/wiki)
