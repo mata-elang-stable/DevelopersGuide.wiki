@@ -98,7 +98,7 @@ if num == 5:
 ## Indentation
 
 - Use spaces, not tabs.
-- The indent size is 4 or 2 spaces. Other indent sizes are not desirable..
+- The indent size is 4 or 2 spaces. Other indent sizes are prohibited.
 
 **Good**
 ```python
@@ -112,9 +112,9 @@ if num == 5:
      print('Number is 5')
 ```
 
-  - Boolean expressions at the same nesting the level that spans multiple lines should have its operators on the left side of the line instead of the right side
+- Boolean expressions at the same nesting the level that spans multiple lines should have its operators on the left side of the line instead of the right side
 
-**Right :**
+**Good**
 ```python
 if columnA == 1 
     \ and columnB == 2 
@@ -122,14 +122,15 @@ if columnA == 1
     print(Correct!)
 ```
 
-**Wrong :**
+**Bad**
 ```python
 if columnA == 1 and \
    columnB == 2 and \
    columnC == 3:
     print(Correct!)
 ```
-  - Be careful not to add a blank line at the end of the source code
+
+- Be careful not to add a blank line at the end of the source code
 
 **Right :**
 ```python
