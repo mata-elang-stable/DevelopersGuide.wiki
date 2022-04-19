@@ -115,7 +115,7 @@ if num == 5:
 - A case label should line up with its switch statement. The case statement is indented.
 
 **Good:**
-```python
+```java
 switch (condition) {
 case fooCondition:
 case barCondition:
@@ -127,7 +127,7 @@ default:
 ```
 
 **Bad:**
-```python
+```java
 switch (condition) {
     case fooCondition:
     case barCondition:
