@@ -74,35 +74,39 @@ if num == 5: print('Number is 5')
 ```
 
 ## Comments
-  - Comments must be added for understandable reasons in every statement context
 
-**Right :**
+- Comments must be added for understandable reasons in every statement context
+
+**Good**
 ```python
 # Show the number to check the pattern 
 num = 2
 num = num + a
-if num == 5: print('Pattern is 5')
+if num == 5:
+    print('Pattern is 5')
 ```
 
-**Wrong :**
+**Bad**
 ```python
 # Add num to a, print Number of num
 num = 2
 num = num + a
-if num == 5: print('Pattern is 5')
+if num == 5:
+    print('Pattern is 5')
 ```
 
 ## Indentation
-  - Use spaces, not tabs
-  - The indent size is 4 spaces
 
-**Right :**
+- Use spaces, not tabs
+- The indent size is 4 spaces
+
+**Good**
 ```python
 if num == 5:
     print('Number is 5')
 ```
 
-**Wrong :**
+**Bad**
 ```python
 if num == 5:
   print('Number is 5')
