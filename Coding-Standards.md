@@ -12,9 +12,10 @@ In Mata Elang development, there are minimal coding standards to improve and mai
 - [Spacing](#spacing)
 
 ## Declare
-  - Be sure to declare variables and functions **at the beginning of the script**
 
-**Right:**
+- Be sure to declare variables and functions at the beginning of the script.
+
+**Good**
 ```python
 int intColumnA
 int intColumnB
@@ -25,7 +26,7 @@ intColumnB = 223
 intColumnC = 323
 ```
 
-**Wrong:**
+**Bad**
 ```python
 int intColumnA
 int intColumnB
@@ -39,24 +40,25 @@ intColumnC = 323
 ```
   
 ## Names
-  - Naming variables are adjusted globally for easy understanding by others
-  - Use descriptive verbs in function names
 
-**Right:**
+- Naming variables are adjusted globally for easy understanding by others
+- Use descriptive verbs in function names
+
+**Good**
 ```python
 def AddNum():
 ```
 
-**Wrong:**
+**Bad**
 ```python
 def Num():
 ```
 
-
 ## Line breaking
-  - Each statement should get its own line
 
-**Right**
+- Each statement should get its own line.
+
+**Good**
 ```python
 num = 2
 num = num + a
@@ -64,7 +66,7 @@ if num == 5:
    print('Number is 5')
 ```
 
-**Wrong**
+**Bad**
 ```python
 num = 2
 num = num + a
