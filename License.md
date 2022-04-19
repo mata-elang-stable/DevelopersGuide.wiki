@@ -1,3 +1,3 @@
-We considered using GNU GPLv3. By using this license, we may charge a fee for the physical act of transferring a copy and there is a possibility to offer professional support and warranty protection in exchange for a fee.
+Software developed for Mata Elang Project should be licensed using GPL v3. A copy of the license is available for viewing at https://www.gnu.org/licenses/gpl-3.0.en.html.
 
-[>> Back to HOME](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki)
+[>> Back to HOME](https://github.com/mata-elang-stable/developersguide/wiki)
