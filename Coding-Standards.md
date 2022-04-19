@@ -41,8 +41,8 @@ intColumnC = 323
   
 ## Names
 
-- Naming variables are adjusted globally for easy understanding by others
-- Use descriptive verbs in function names
+- Naming variables are adjusted globally for easy understanding by others.
+- Use descriptive verbs in function names.
 
 **Good**
 ```python
@@ -75,7 +75,7 @@ if num == 5: print('Number is 5')
 
 ## Comments
 
-- Comments must be added for understandable reasons in every statement context
+- Comments must be added for understandable reasons in every statement context.
 
 **Good**
 ```python
@@ -97,8 +97,8 @@ if num == 5:
 
 ## Indentation
 
-- Use spaces, not tabs
-- The indent size is 4 spaces
+- Use spaces, not tabs.
+- The indent size is 4 or 2 spaces. Other indent sizes are not desirable..
 
 **Good**
 ```python
@@ -109,7 +109,7 @@ if num == 5:
 **Bad**
 ```python
 if num == 5:
-  print('Number is 5')
+     print('Number is 5')
 ```
 
   - Boolean expressions at the same nesting the level that spans multiple lines should have its operators on the left side of the line instead of the right side
