@@ -1,5 +1,3 @@
-# Purpose
-
 The purpose of this policy is to establish guidelines for software development of Mata Elang Project. This policy will better allow to standardize the software development, and a higher quality software product delivered to users.
 
 # The Coding Standard
@@ -20,6 +18,7 @@ Requirements Testing	Rational
 [Insert testing technique]	[Insert the corresponding testing tool]
 
 # Licensing
+
 
 Software developed for Mata Elang Project should be licensed using GPL v3. A copy of the license is available for viewing at https://www.gnu.org/licenses/gpl-3.0.en.html.
 
