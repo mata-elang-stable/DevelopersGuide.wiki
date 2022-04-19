@@ -15,7 +15,7 @@ In Mata Elang development, there are minimal coding standards to improve and mai
 
 - Be sure to declare variables and functions at the beginning of the script.
 
-**Good**
+**Good:**
 ```python
 int intColumnA
 int intColumnB
@@ -26,7 +26,7 @@ intColumnB = 223
 intColumnC = 323
 ```
 
-**Bad**
+**Bad:**
 ```python
 int intColumnA
 int intColumnB
@@ -44,12 +44,12 @@ intColumnC = 323
 - Naming variables are adjusted globally for easy understanding by others.
 - Use descriptive verbs in function names.
 
-**Good**
+**Good:**
 ```python
 def AddNum():
 ```
 
-**Bad**
+**Bad:**
 ```python
 def Num():
 ```
@@ -58,7 +58,7 @@ def Num():
 
 - Each statement should get its own line.
 
-**Good**
+**Good:**
 ```python
 num = 2
 num = num + a
@@ -66,7 +66,7 @@ if num == 5:
    print('Number is 5')
 ```
 
-**Bad**
+**Bad:**
 ```python
 num = 2
 num = num + a
@@ -77,7 +77,7 @@ if num == 5: print('Number is 5')
 
 - Comments must be added for understandable reasons in every statement context.
 
-**Good**
+**Good:**
 ```python
 # Show the number to check the pattern 
 num = 2
@@ -86,7 +86,7 @@ if num == 5:
     print('Pattern is 5')
 ```
 
-**Bad**
+**Bad:**
 ```python
 # Add num to a, print Number of num
 num = 2
@@ -100,16 +100,42 @@ if num == 5:
 - Use spaces, not tabs.
 - The indent size is 4 or 2 spaces. Other indent sizes are prohibited.
 
-**Good**
+**Good:**
 ```python
 if num == 5:
     print('Number is 5')
 ```
 
-**Bad**
+**Bad:**
 ```python
 if num == 5:
      print('Number is 5')
+```
+
+- A case label should line up with its switch statement. The case statement is indented.
+
+**Good:**
+```python
+switch (condition) {
+case fooCondition:
+case barCondition:
+    i++;
+    break;
+default:
+    i--;
+}
+```
+
+**Bad:**
+```python
+switch (condition) {
+    case fooCondition:
+    case barCondition:
+        i++;
+        break;
+    default:
+        i--;
+}
 ```
 
 - Boolean expressions at the same nesting the level that spans multiple lines should have its operators on the left side of the line instead of the right side
@@ -149,25 +175,20 @@ if columnA == 1 and \
 ```
 
 ## Spacing
-  - Do not place spaces around unary operators
 
-**Right :**
+- Do not place spaces around unary operators
+
+**Good:**
 ```python
-for(i=0; i<10; i++)
-{
-​    printf(i) 
-}
+i++
 ```
 
-**Wrong :**
+**Bad:**
 ```python
-for(i=0; i<10; i ++)
-{
-​    printf(i) 
-}     
-```
- 
-  - Do not place spaces before comma and semicolon, colon
+i ++
+``
+
+- Do not place spaces before comma and semicolon, colon
 
 **Right :**
 ```python
