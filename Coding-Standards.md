@@ -59,18 +59,21 @@ public static int num() { ... }
 - Each statement should get its own line.
 
 **Good:**
-```python
-num = 2
-num = num + a
-if num == 5:
-   print('Number is 5')
+```java
+num = 2;
+num = num + a;
+if (num == 5) {
+    print('Number is 5');
+}
 ```
 
 **Bad:**
-```python
-num = 2
-num = num + a
-if num == 5: print('Number is 5')
+```java
+num = 2;
+num = num + a;
+if (num == 5) {
+    print('Number is 5');
+}
 ```
 
 ## Comments
