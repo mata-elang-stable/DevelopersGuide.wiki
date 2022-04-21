@@ -1,7 +1,7 @@
 ## Documents
 
 - [Developer's Guide](https://github.com/mata-elang-stable/developersguide/wiki): 
-This is a guideline for people to participate in the development of Mata Elang
+This is a guideline for people to participate in the development of Mata Elang.
 
 - [Installation Guide](https://github.com/mata-elang-stable/mataelang-platform/wiki): 
 This is the installation manual for Mata Elang.
