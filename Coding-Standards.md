@@ -16,27 +16,27 @@ In Mata Elang development, there are minimal coding standards to improve and mai
 - Be sure to declare variables and functions at the beginning of the script.
 
 **Good:**
-```python
-int intColumnA
-int intColumnB
-int intColumnC
+```java
+int intColumnA;
+int intColumnB;
+int intColumnC;
 
-intColumnA = 123
-intColumnB = 223
-intColumnC = 323
+intColumnA = 123;
+intColumnB = 223;
+intColumnC = 323;
 ```
 
 **Bad:**
-```python
-int intColumnA
-int intColumnB
+```java
+int intColumnA;
+int intColumnB;
 
-intColumnA = 123
-intColumnB = 223
+intColumnA = 123;
+intColumnB = 223;
 
-int intColumnC
+int intColumnC;
 
-intColumnC = 323
+intColumnC = 323;
 ```
   
 ## Names
