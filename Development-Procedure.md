@@ -14,11 +14,12 @@ Referense page : [Using Git](https://docs.github.com/en/get-started/using-git) i
 
 - See the detail of Test in the [Teste Requirements](https://github.com/mata-elang-stable/developersguide/wiki/test-requirements).
 
-### Step 4: Commit
+### Step 4: Commit & push to the original repository
 
 ```
 git add <FILE> | <DIRECTORY>
 git commit -m '<COMMIT_MESSAGE>'
+git push
 ```
 
 - Make sure to add a comment when you commit
