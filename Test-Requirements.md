@@ -10,7 +10,7 @@ The developers are asked to complete Unit and Integration testing before pushing
 | Integration Testing (IT) | Check the interfaces between components. IT works to expose defects in the interfaces and interaction between components and allows interface issues to be located more quickly and fixed. | Developer |
 | System Testing (ST) | Check a completely integrated system to verify that the system meets its requirements. | Committer |
 
-| Testing Level | Explanation |
+| Testing Type | Explanation |
 | --- | --- |
 | Functional Testing​ | Check the system meets the functional requirement.​ |
 | Installation Testing​ | Check if the specified installation procedures succeed.​ |
