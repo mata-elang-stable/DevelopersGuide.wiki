@@ -78,21 +78,23 @@ if num == 5: print('Number is 5')
 - Comments must be added for understandable reasons in every statement context.
 
 **Good:**
-```python
+```java
 # Show the number to check the pattern 
-num = 2
-num = num + a
-if num == 5:
-    print('Pattern is 5')
+num = 2;
+num = num + a;
+if (num == 5) {
+    print('Pattern is 5');
+}
 ```
 
 **Bad:**
-```python
+```java
 # Add num to a, print Number of num
-num = 2
-num = num + a
-if num == 5:
-    print('Pattern is 5')
+num = 2;
+num = num + a;
+if (num == 5) {
+    print('Pattern is 5');
+}
 ```
 
 ## Indentation
@@ -102,14 +104,16 @@ if num == 5:
 
 **Good:**
 ```java
-if (num == 5)
+if (num == 5) {
     print('Number is 5');
+}
 ```
 
 **Bad:**
 ```python
-if (num == 5)
+if (num == 5) {
       print('Number is 5');
+}
 ```
 
 - A case label should not be indented. The case statement is indented.
@@ -136,56 +140,6 @@ switch (condition) {
     default:
         i--;
 }
-```
-
-- Boolean expressions at the same nesting the level that spans multiple lines should have its operators on the left side of the line instead of the right side.
-
-**Good**
-```java
-return attribute.name() == srcAttr
-    || attribute.name() == lowsrcAttr
-    || (attribute.name() == usemapAttr && attribute.value().string()[0] != '#');
-```
-
-**Bad**
-```java
-return attribute.name() == srcAttr ||
-    attribute.name() == lowsrcAttr ||
-    (attribute.name() == usemapAttr && attr->value().string()[0] != '#');
-```
-
-## Spacing
-
-- Do not place spaces around unary operators
-
-**Good:**
-```java
-i++;
-```
-
-**Bad:**
-```java
-i ++;
-```
-
-- Do not place spaces before comma and semicolon, colon
-
-**Good:**
-```python
-result = 0
- 
-while(result < 3):
-    print(result)
-    result += 1
-```
-
-**Bad:**
-```python
-result = 0
- 
-while(result < 3) :
-    print(result)
-    result += 1   
 ```
 
 [>> Back to HOME](https://github.com/mata-elang-stable/developersguide/wiki)
