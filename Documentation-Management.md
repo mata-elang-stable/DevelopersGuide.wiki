@@ -6,10 +6,8 @@ This is the installation manual for Mata Elang.
 
 ## Procedure for inquiring and request of revising
 
-1. For inquiries and requests regarding documents, the user sends a message to a contact person.
+1. For inquiries and requests regarding documents, please send a message via "Issue" on GitHub.
 
-2. The contact person reports to the project and decides which part to fix within the project.
-
-3. The project will tell the answer discussed in the project to the user.
+2. The project will reply with the answer to your inquiry or the result of your request.
 
 [>> Back to HOME](https://github.com/mata-elang-stable/developersguide/wiki)
