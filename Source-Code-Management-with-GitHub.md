@@ -1,5 +1,15 @@
 We use GitHub as a source code platform for version control and publish Mata Elang to the public.
 
+| Branch Name | Role | Derivation Source | Merge Destination |
+| --- | --- | --- | --- |
+| master | A branch to put the released version. |  |   |
+| develop | A branch to store the developing source code | master | release |
+| release | A branch to put the version to be released next | develop | develop, mater |
+| feature-* | A branch to put the source code for the development of new features | develop | develop |
+| bugfix-* | A branch to fix bugs of the developing version | develop | develop |
+| hotfix-* | A branch to fix bugs of the released version | master | develop, master |
+
+
 Mata Elang repository have two main branches, `master` and `develop`.
 
 In generally, The main branch is derivation source for the supporting branch. 
@@ -20,14 +30,4 @@ Source : <a href="https://nvie.com/posts/a-successful-git-branching-model/"><i> 
 
 ## Each role of the branches is explained in the following table:
 
-| Branch Name | Role | Derivation Source | Merge Destination |
-| --- | --- | --- | --- |
-| master | A branch to put the released version. |  |   |
-| develop | A branch to store the developing source code | master | release |
-| release | A branch to put the version to be released next | develop | develop, mater |
-| feature-* | A branch to put the source code for the development of new features | develop | develop |
-| bugfix-* | A branch to fix bugs of the developing version | develop | develop |
-| hotfix-* | A branch to fix bugs of the released version | master | develop, master |
-
 [>> Back to HOME](https://github.com/mata-elang-stable/developersguide/wiki)
-
