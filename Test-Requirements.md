@@ -1,11 +1,29 @@
 This Mata Elang Stable is required to have the same quality as industrial products.
 
-|     |     |
+| Testing Level | Explanation |
 | --- | --- |
 | Unit Testing​ (UT) | Check the functionality of a specific section of code at the function level or at the class level. UT increases software quality and reduces the risks, time, and costs of software development before the following testing.​ |
 | Integration Testing (IT) | Check the interfaces between components. IT works to expose defects in the interfaces and interaction between components and allows interface issues to be located more quickly and fixed. |
 | System Testing (ST) | Check a completely integrated system to verify that the system meets its requirements. |
 | Acceptance Testing (AT) | 1. User Acceptance Testing (UAT)​, Check the system meets the user requirements. 2. Operational Acceptance Testing (OAT), Check the operational readiness to go live.​, 3. Contractual Acceptance Testing (CAT), Check the contract's acceptance criteria defined in the contract.|
+
+
+
+| Testing Level | Explanation |
+| --- | --- |
+| Functional Testing​ | Check the system meets the functional requirement.​ |
+| Installation Testing​ | Check if the specified installation procedures succeed.​ |
+| Compatibility Testing​ | Assess the system behavior in different environment.​ |
+| Smoke Testing​ | Preliminary testing to reveal simple failures before further testing.​ |
+| Regression Testing​ | Check previously existing functions after major code changes.​ |
+| Stability Testing​ | Assess the efficiency and ability of the system to run continuously over a long period of time.​ |
+| Destructive Testing​ | Check the system works as expected even after a system failure.​ |
+| Performance Testing​ | Assess the system performance in terms of responsiveness and stability under a particular workload.​ |
+| Usability Testing​ | Assess if the user interface is easy to use and understand.​ |
+| Accessibility Testing​ | Assess if the user interfaces are designed for people with aging and disabilities.​ |
+| Security Testing​ | Uncover vulnerabilities, threats and risks in the system, and prevent malicious attacks from the outside.​ |
+| Concurrent Testing​ | Assess the behavior and performance of the system during concurrency.​ |
+| Simulator Attack Testing | Check the system behavior using simulator attack tools.​ |
 
 
 
