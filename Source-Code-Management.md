@@ -1,8 +1,6 @@
 We use GitHub as a source code platform for version control and publish Mata Elang to the public.
 
-The following branches are used for Mata Elang Development.
-
-The role of each branches is explained in the following table.
+The various branches are used for Mata Elang development. The roles of each branches are described in the following table.
 
 | Branch Name | Role | Derivation Source | Merge Destination |
 | --- | --- | --- | --- |
@@ -13,7 +11,7 @@ The role of each branches is explained in the following table.
 | bugfix-* | A branch to fix bugs of the developing version | develop | develop |
 | hotfix-* | A branch to fix bugs of the released version | master | develop, master |
 
-In generally, The main branch is derivation source for the supporting branch. 
+The following figure shows how branches work and the flow of branch control.
 
 <img src="https://user-images.githubusercontent.com/89955708/151321633-a4f9bee6-3c4a-4ced-ba03-cd46c86fab1e.png" width="800px" alt="Fig" title="Supporting branches">
 
