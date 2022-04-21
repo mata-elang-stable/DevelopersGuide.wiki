@@ -12,7 +12,7 @@ Reference page : [Using Git](https://docs.github.com/en/get-started/using-git) i
 
 ### Step 3: Testing
 
-- See the detail of Test in the [Teste Requirements](https://github.com/mata-elang-stable/developersguide/wiki/test-requirements).
+- See the detail of Test in the [Test Requirements](https://github.com/mata-elang-stable/developersguide/wiki/test-requirements).
 
 ### Step 4: Commit
 
