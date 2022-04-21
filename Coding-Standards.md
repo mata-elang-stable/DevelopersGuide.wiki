@@ -97,22 +97,22 @@ if num == 5:
 
 ## Indentation
 
-- Use spaces, not tabs.
-- The indent size is 4 or 2 spaces. Other indent sizes are prohibited.
+- Use 4 or 2 spaces for indenting, not tabs.
+- The other indent sizes are prohibited.
 
 **Good:**
-```python
-if num == 5:
-    print('Number is 5')
+```java
+if (num == 5)
+    print('Number is 5');
 ```
 
 **Bad:**
 ```python
-if num == 5:
-     print('Number is 5')
+if (num == 5)
+      print('Number is 5');
 ```
 
-- A case label should line up with its switch statement. The case statement is indented.
+- A case label should not be indented. The case statement is indented.
 
 **Good:**
 ```java
@@ -138,22 +138,20 @@ switch (condition) {
 }
 ```
 
-- Boolean expressions at the same nesting the level that spans multiple lines should have its operators on the left side of the line instead of the right side
+- Boolean expressions at the same nesting the level that spans multiple lines should have its operators on the left side of the line instead of the right side.
 
 **Good**
-```python
-if columnA == 1 
-    \ and columnB == 2 
-    \ and columnC == 3:
-    print(Correct!)
+```java
+return attribute.name() == srcAttr
+    || attribute.name() == lowsrcAttr
+    || (attribute.name() == usemapAttr && attribute.value().string()[0] != '#');
 ```
 
 **Bad**
-```python
-if columnA == 1 and \
-   columnB == 2 and \
-   columnC == 3:
-    print(Correct!)
+```java
+return attribute.name() == srcAttr ||
+    attribute.name() == lowsrcAttr ||
+    (attribute.name() == usemapAttr && attr->value().string()[0] != '#');
 ```
 
 ## Spacing
