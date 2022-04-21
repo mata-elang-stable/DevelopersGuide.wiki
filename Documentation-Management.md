@@ -6,12 +6,12 @@ This is a guideline for people to participate in the development of Mata Elang.
 - [Installation Guide](https://github.com/mata-elang-stable/mataelang-platform/wiki): 
 This is the installation manual for Mata Elang.
 
-## Procedure to Fix documents
+## Procedure for inquiring about documents and request of revising documents
 
-1. For _inquiries_ and _requests_ of the documents, **the user** sends _a message_ to **a contact person**
-2. The **contact person** reports the *request part* to **the project** and decides which part to fix within **the project**
-3. **The project** will tell _the answer_ discussed in **the project** to **the user**
+1. For inquiries and requests regarding documents, the user sends a message to a contact person.
 
-![image](https://user-images.githubusercontent.com/89955708/152484436-242f95ee-725f-479d-85f7-71044a7cfd86.png "Management Flow")
+2. The contact person reports to the project and decides which part to fix within the project.
 
-[>> Back to HOME](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki)
+3. The project will tell the answer discussed in the project to the user.
+
+[>> Back to HOME](https://github.com/mata-elang-stable/developersguide/wiki)
