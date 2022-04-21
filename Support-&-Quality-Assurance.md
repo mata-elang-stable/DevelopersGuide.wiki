@@ -2,7 +2,7 @@
 
 - Once the product is released, we will continue the bug fix activity for at least 24 months.
 
-| Version | Release Data | End of Support |
+| Version | Release | End of Support |
 | --- | --- | --- |
 | 1.0 | April 2022 | March 2024 |
 
