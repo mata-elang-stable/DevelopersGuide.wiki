@@ -37,10 +37,10 @@ git push
 
 ### Step 7: Review
 
-- The committer review the 
+- The committer will check for the changed source code and give feedback to the developer if necessary.
 
 ### Step 8: Merge
 
-After passing the review process, the source code will be merged into master branch and released to the public.
+After passing the review, the source code will be merged into master branch and released to the public.
 
 [>> Back to HOME](https://github.com/mata-elang-stable/developersguide/wiki)
