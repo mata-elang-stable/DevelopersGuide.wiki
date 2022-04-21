@@ -2,6 +2,8 @@ This Mata Elang Stable aims to have the same quality as industrial products.
 
 Therefore, the project defines the following test requirements as a reference of the test specifications.
 
+The developers are asked to complete Unit and Integration testing before pushing to the original repository.
+
 | Testing Level | Explanation | Person in Charge |
 | --- | --- | --- |
 | Unit Testing​ (UT) | Check the functionality of a specific section of code at the function level or at the class level. UT increases software quality and reduces the risks, time, and costs of software development before the following testing.​ | Developer |
