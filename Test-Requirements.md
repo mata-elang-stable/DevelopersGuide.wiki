@@ -1,7 +1,7 @@
 This Mata Elang Stable is required to have the same quality as industrial products.
 
 | Testing Level | Explanation | Person in Charge |
-| --- | --- |
+| --- | --- | --- |
 | Unit Testing​ | Check the functionality of a specific section of code at the function level or at the class level. UT increases software quality and reduces the risks, time, and costs of software development before the following testing.​ | Developer |
 | Integration Testing | Check the interfaces between components. IT works to expose defects in the interfaces and interaction between components and allows interface issues to be located more quickly and fixed. | Developer |
 | System Testing | Check a completely integrated system to verify that the system meets its requirements. | Committer |
