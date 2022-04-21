@@ -1,6 +1,6 @@
 ## LTS (Long Term Support)
 
-- Once the product is released, we will continue the bug fix activity for at **least 24 months** (= the lifetime of the product).
+- Once the product is released, we will continue the bug fix activity for at least 24 months.
 
 | Version | Release Data | End of Support |
 | --- | --- | --- |
