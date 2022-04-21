@@ -11,11 +11,11 @@
 The quality of this software is managed under the project team.
 
 1. For inquiries and bug reports, please send a message via "Issue" on GitHub.
-2. The project will reply with the answer to your inquiry or bug report.
+2. The project will reply to your inquiry or bug report.
 
 ## Contact
 
-Here's the contact information when you found bugs of Mata Elang:
+Here's the contact information when you found bugs of Mata Elang.
 
 See the detail of contact in [Mata Elang Community](https://github.com/mata-elang-stable/developersguide/wiki/overview#mata-elang-community)
 
