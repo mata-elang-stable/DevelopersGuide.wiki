@@ -23,7 +23,7 @@ Welcome to the Developer's Guide wiki!
 - [Development Policy](https://github.com/mata-elang-stable/developersguide/wiki/development-policy)
 - [Source Code Management](https://github.com/mata-elang-stable/developersguide/wiki/source-code-management)
 - [Development Procedure](https://github.com/mata-elang-stable/developersguide/wiki/development-procedure)
-- [Test Requirement](https://github.com/mata-elang-stable/developersguide/wiki/test-requirement)
+- [Test Requirements](https://github.com/mata-elang-stable/developersguide/wiki/test-requirements)
 - [Coding Standards](https://github.com/mata-elang-stable/developersguide/wiki/coding-standards)
 - [License](https://github.com/mata-elang-stable/developersguide/wiki/license)
 
