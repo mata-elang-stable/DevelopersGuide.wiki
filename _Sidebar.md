@@ -29,6 +29,6 @@ Welcome to the Developer's Guide wiki!
 
 ## 4. Management
 
-- [**Version Control of Mata Elang**](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki/Version-Control-of-Mata-Elang)
+- [Version Control](https://github.com/mata-elang-stable/developersguide/wiki/version-control)
 - [**Long Term Support & Quality Assurance**](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki/Long-Term-Support-&-Quality-Assurance)
 - [Document Management](https://github.com/mata-elang-stable/developersguide/wiki/document-management)
