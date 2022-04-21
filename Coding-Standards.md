@@ -45,13 +45,13 @@ intColumnC = 323;
 - Use descriptive verbs in function names.
 
 **Good:**
-```python
-def AddNum():
+```java
+public static int addNum() { ... }
 ```
 
 **Bad:**
 ```python
-def Num():
+public static int num() { ... }
 ```
 
 ## Line breaking
