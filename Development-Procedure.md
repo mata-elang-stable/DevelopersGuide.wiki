@@ -14,26 +14,34 @@ Reference page : [Using Git](https://docs.github.com/en/get-started/using-git) i
 
 - See the detail of Test in the [Teste Requirements](https://github.com/mata-elang-stable/developersguide/wiki/test-requirements).
 
-### Step 4: Commit & push to the original repository
+### Step 4: Commit
 
 ```
 git add <FILE> | <DIRECTORY>
 git commit -m '<COMMIT_MESSAGE>'
-git push
 ```
 
 - Make sure to add a comment when you commit
 - Please describe the changes in detail in the comments
 
-### Step 5: Pull request
+### Step 5: Merge the changes and push to the original repository
+
+- Merge the source codes changed by the other developers and push to the original repository.
+
+```
+git fetch
+git push
+```
+
+### Step 6: Pull request
 
 ```
 git push --set-upstream origin <BRANCH_NAME>
 ```
 
-### Step 6: Review
+### Step 7: Review
 
-### Step 7: Merge
+### Step 8: Merge
 
 After passing the review process, the source code will be merged into master branch and released to the public.
 
