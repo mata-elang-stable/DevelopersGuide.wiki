@@ -4,8 +4,6 @@
 git clone -branch <BRANCH_NAME> <REPOSITORY_URL>
 ``` 
 
-Reference page : [Using Git](https://docs.github.com/en/get-started/using-git) in GitHub Docs
-
 ### Step 2: Start coding
 
 - See the detail of Coding in the [Coding Standards](https://github.com/mata-elang-stable/developersguide/wiki/coding-standards).
@@ -21,8 +19,8 @@ git add <FILE> | <DIRECTORY>
 git commit -m '<COMMIT_MESSAGE>'
 ```
 
-- Make sure to add a comment when you commit
-- Please describe the changes in detail in the comments
+- Make sure to add a comment when you commit.
+- Please describe the changes in detail in the comments.
 
 ### Step 5: Merge the changes and push to the original repository
 
@@ -35,11 +33,11 @@ git push
 
 ### Step 6: Pull request
 
-```
-git push --set-upstream origin <BRANCH_NAME>
-```
+- Send the pull request to committers of Mata Elang.
 
 ### Step 7: Review
+
+- The committer review the 
 
 ### Step 8: Merge
 
