@@ -9,7 +9,7 @@ Referanse page : [Using Git](https://docs.github.com/en/get-started/using-git) i
 ### Step2: Start Coding & Test
 
 - See the detail of Coding in the [Coding Standards](https://github.com/mata-elang-stable/developersguide/wiki/coding-standards).
-- See the detail of Test in the [Teste Requirement](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki/Test-Requirement).
+- See the detail of Test in the [Teste Requirements](https://github.com/mata-elang-stable/developersguide/wiki/test-requirements).
 
 ### Step4: Commit
 ```
