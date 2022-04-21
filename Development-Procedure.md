@@ -6,7 +6,7 @@ git clone -branch <BRANCH_NAME> <REPOSITORY_URL>
 
 Referense page : [Using Git](https://docs.github.com/en/get-started/using-git) in GitHub Docs
 
-### Step 2: Start Coding
+### Step 2: Start coding
 
 - See the detail of Coding in the [Coding Standards](https://github.com/mata-elang-stable/developersguide/wiki/coding-standards).
 
