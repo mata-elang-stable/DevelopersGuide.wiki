@@ -4,7 +4,7 @@
 git clone -branch <BRANCH_NAME> <REPOSITORY_URL>
 ``` 
 
-Referense page : [Using Git](https://docs.github.com/en/get-started/using-git) in GitHub Docs
+Reference page : [Using Git](https://docs.github.com/en/get-started/using-git) in GitHub Docs
 
 ### Step 2: Start coding
 
