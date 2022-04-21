@@ -1,5 +1,15 @@
-# Test Items
-This Mata Elang Stable is required to have the same quality as industrial products. The Mata Elang Stable mainly consists of the combination of OSS software. Therefore, the following test items are required to be done by each **developer** and **committer**. 
+This Mata Elang Stable is required to have the same quality as industrial products.
+
+|     |     |
+| --- | --- |
+| Unit Testing​ (UT) | Check the functionality of a specific section of code at the function level or at the class level. UT increases software quality and reduces the risks, time, and costs of software development before the following testing.​ |
+| Integration Testing (IT) | Check the interfaces between components. IT works to expose defects in the interfaces and interaction between components and allows interface issues to be located more quickly and fixed. |
+| System Testing (ST) | Check a completely integrated system to verify that the system meets its requirements. |
+| Acceptance Testing (AT) | 1. User Acceptance Testing (UAT)​, Check the system meets the user requirements. 2. Operational Acceptance Testing (OAT), Check the operational readiness to go live.​, 3. Contractual Acceptance Testing (CAT), Check the contract's acceptance criteria defined in the contract.|
+
+
+
+The Mata Elang Stable mainly consists of the combination of OSS software. Therefore, the following test items are required to be done by each developer and committer. 
 
 - [1. Developer's Task](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki/Testing/#1-developers-task)
   - [1-1. Unit Test](https://github.com/Mata-Elang-Stable/DevelopersGuide/wiki/Testing/#1-1-unit-test)
