@@ -8,10 +8,10 @@
 
 ## Quality Assurance
 
-The quality of this OSS is managed under the project team according to **the following flow**.
+The quality of this software is managed under the project team.
 
-1. For _inquiries_ and _bug fix requests_, **the user** sends _a message_ to **a contact person**.
-2. **The project** will tell _the answer_ discussed in **the project** to **the user**.
+1. For inquiries and bug reports, please send a message via "Issue" on GitHub.
+2. The project will reply with the answer to your inquiry or bug report.
 
 ## Contact
 
