@@ -2,14 +2,7 @@ The purpose of this policy is to establish guidelines for software development o
 
 # The Coding Standard
 
-The coding standard for the software development is as follows:
-
-[Insert the standard here or provide a link to the standard. If more than one policy, then provide them as separate documents.]
-The Development Environment
-The following integrated development environments (IDEs) should be used for all software development projects. In situations where development is being done using personal resources, a compatible IDE must be used that does not negatively impact or hinder the development process in any way. 
-1.	[Insert name of IDE here]
-2.	[Insert name of IDE here]
-3.	[Insert name of IDE here]
+https://github.com/mata-elang-stable/developersguide/wiki/coding-standards
 
 # Software Testing Tools and Techniques
 The following software testing tools and techniques must be used:
