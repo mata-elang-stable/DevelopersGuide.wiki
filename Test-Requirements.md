@@ -1,4 +1,6 @@
-This Mata Elang Stable is required to have the same quality as industrial products.
+This Mata Elang Stable aims to have the same quality as industrial products.
+
+Therefore, the project defines the following test requirements as a reference of the test specifications.
 
 | Testing Level | Explanation | Person in Charge |
 | --- | --- | --- |
