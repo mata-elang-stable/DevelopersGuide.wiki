@@ -6,10 +6,9 @@ In Mata Elang development, there are minimal coding standards to improve and mai
 
 - [Declare](#declare)
 - [Names](#names)
-- [Line breaking](#linebreaking)
+- [Line breaking](#line-breaking)
 - [Comments](#comments)
 - [Indentation](#indentation)
-- [Spacing](#spacing)
 
 ## Declare
 
