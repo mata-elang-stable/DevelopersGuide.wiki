@@ -13,7 +13,7 @@ The various branches are used for Mata Elang development. The roles of each bran
 
 The following figure shows how branches work and the flow of branch control.
 
-<img src="https://user-images.githubusercontent.com/89955708/151321633-a4f9bee6-3c4a-4ced-ba03-cd46c86fab1e.png" width="540px" alt="Fig" title="Supporting branches">
+<img src="https://user-images.githubusercontent.com/89955708/151321633-a4f9bee6-3c4a-4ced-ba03-cd46c86fab1e.png" width="648px" alt="Fig" title="Supporting branches">
 
 Source : <a href="https://nvie.com/posts/a-successful-git-branching-model/"><i> https://nvie.com/posts/a-successful-git-branching-model/ </i></a>
 
