@@ -26,7 +26,7 @@ The following figure shows the common network topology with one firewall and one
 
 | Item | Specification | Quantity |
 | --- | --- | :---: |
-| CPU | Intel Core i7 / Ryzen 7 | 1 |
+| CPU | Intel Core i7 or Xeon | 1 |
 | Network | 1 GbE LAN | 1 |
 | Memory | 64 GB RAM | 1 |
 | Storage | 500 GB SSD |2 |
