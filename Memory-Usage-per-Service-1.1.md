@@ -4,7 +4,7 @@
 | Docker Engine | 0.1   |
 | Snort         | 0.2   |
 | Mosquitto     | 0.1   |
-| Kafka         | 0.8   |
+| Kafka         | 1.8   |
 | Hadoop        | 1.0   |
 | Spark         | 1.0   |
 | Kaspacore     | 1.8   |
@@ -27,8 +27,19 @@
 
 ### Defense Center
 
-| Service | Memory (GB) |
-| --- | :---: |
+| Service         | Memory (GB) |
+| ---             | :---:    |
+| Ubuntu Server   | 0.3      |
+| Docker Engine   | 0.1      |
+| Mosquitto       | 0.1      |
+| Kafka           | 1.8      |
+| Hadoop          | 1.0      |
+| Spark           | 1.0      |
+| Kaspacore       | 1.8      |
+| Zabbix Agent    | 0.1      |
+| **Total**       | **6.2**  |
+| **Recommended** | **16.0** |
+
 | Ubuntu Server | 0.3 |
 | Mosquitto | 0.1 |
 | Kafka | 4.7 |
