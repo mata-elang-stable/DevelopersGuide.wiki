@@ -5,9 +5,9 @@
 | Snort         | 0.2   |
 | Mosquitto     | 0.1   |
 | Kafka         | 1.8   |
-| Hadoop        | 1.0   |
-| Spark         | 1.0   |
-| Kaspacore     | 1.8   |
+| Hadoop        | 2.2   |
+| Spark         | 1.1   |
+| Kaspacore     | 2.2   |
 | ELK | 3.7 |
 | Zabbix Server | 0.8   |
 | Zabbix Agent  | 0.1   |
@@ -33,9 +33,9 @@
 | Docker Engine   | 0.1      |
 | Mosquitto       | 0.1      |
 | Kafka           | 1.8      |
-| Hadoop          | 1.0      |
-| Spark           | 1.0      |
-| Kaspacore       | 1.8      |
+| Hadoop          | 2.2      |
+| Spark           | 1.1      |
+| Kaspacore       | 2.2      |
 | Zabbix Agent    | 0.1      |
 | **Total**       | **6.2**  |
 | **Recommended** | **16.0** |
