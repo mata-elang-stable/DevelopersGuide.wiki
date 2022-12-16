@@ -16,13 +16,14 @@
 
 ### Sensor
 
-| Service | Memory (GB) |
-| --- | :---: |
-| Ubuntu Server | 0.3 |
-| Snort | 0.8 |
-| Zabbix Agent | 0.007 |
-| Total | 1.2 |
-| Recommended | 2.0 |
+| Service         | Memory (GB) |
+| ---             | :---:   |
+| Ubuntu Server   | 0.3     |
+| Docker Engine   | 0.1     |
+| Snort           | 0.2     |
+| Zabbix Agent    | 0.1     |
+| **Total**       | **0.7** |
+| **Recommended** | **2.0** |
 
 ### Defense Center
 
