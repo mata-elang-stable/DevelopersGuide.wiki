@@ -37,7 +37,7 @@
 | Spark           | 1.1      |
 | Kaspacore       | 2.2      |
 | Zabbix Agent    | 0.1      |
-| **Total**       | **6.2**  |
+| **Total**       | **7.9**  |
 | **Recommended** | **16.0** |
 
 | Ubuntu Server | 0.3 |
