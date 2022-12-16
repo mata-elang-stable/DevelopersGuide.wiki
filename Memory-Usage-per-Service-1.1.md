@@ -49,7 +49,7 @@
 | ELK | 3.7 |
 | Zabbix Server   | 0.8      |
 | Zabbix Agent    | 0.1      |
-| **Total**       | **7.9**  |
+| **Total**       | **5.0**  |
 | **Recommended** | **16.0** |
 
 | Zabbix Server | 0.4 |
