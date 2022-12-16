@@ -16,7 +16,7 @@
 
 ### Sensor
 
-| Service         | Memory (GB) |
+| Service         | Minimum Memory (GB) |
 | ---             | :---:   |
 | Ubuntu Server   | 0.3     |
 | Docker Engine   | 0.1     |
@@ -27,7 +27,7 @@
 
 ### Defense Center
 
-| Service         | Memory (GB) |
+| Service         | Minimum Memory (GB) |
 | ---             | :---:    |
 | Ubuntu Server   | 0.3      |
 | Docker Engine   | 0.1      |
