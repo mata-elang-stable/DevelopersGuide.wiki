@@ -1,6 +1,6 @@
-The information here shows the minimum amount of memory required for each service and examples of server configuration.
+This information here shows the minimum amount of memory required for each service and examples of server configuration.
 
-#### Minimum amount of memory required for each service
+### Minimum amount of memory required for each service
 
 | Service | Minimum Memory (GB) |
 | --- | :---: |
@@ -15,9 +15,9 @@ The information here shows the minimum amount of memory required for each servic
 | Zabbix Server     | 0.8 |
 | Zabbix Agent      | 0.1 |
 
-#### Examples of server configuration
+### Examples of server configuration
 
-### Sensor
+#### Sensor
 
 | Service         | Minimum Memory (GB) |
 | ---             | :---:   |
@@ -28,7 +28,7 @@ The information here shows the minimum amount of memory required for each servic
 | **Total**       | **0.7** |
 | **Recommended** | **2.0** |
 
-### Defense Center
+#### Defense Center
 
 | Service | Minimum Memory (GB) |
 | --- | :---: |
@@ -41,7 +41,7 @@ The information here shows the minimum amount of memory required for each servic
 | **Total**         | **8.0**  |
 | **Recommended**   | **16.0** |
 
-### Dashboard
+#### Dashboard
 
 | Service         | Minimum Memory (GB) |
 | ---             | :---:    |
@@ -53,7 +53,7 @@ The information here shows the minimum amount of memory required for each servic
 | **Total**       | **3.9**  |
 | **Recommended** | **8.0**  |
 
-### All-in-one Defense Center
+#### All-in-one Defense Center
 
 | Service | Minimum Memory (GB) |
 | --- | :---: |
