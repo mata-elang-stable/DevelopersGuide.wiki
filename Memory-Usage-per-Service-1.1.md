@@ -1,16 +1,15 @@
 | Service | Minimum Memory (GB) |
-| ---           | :---: |
-| Ubuntu Server | 0.3   |
-| Docker Engine | 0.1   |
-| Snort         | 0.2   |
-| Mosquitto     | 0.1   |
-| Kafka         | 1.8   |
-| Hadoop        | 2.2   |
-| Spark         | 1.1   |
-| Kaspacore     | 2.2   |
-| ELK | 3.7 |
-| Zabbix Server | 0.8   |
-| Zabbix Agent  | 0.1   |
+| --- | :---: |
+| Ubuntu Server     | 0.3 |
+| Docker Engine     | 0.1 |
+| Snort             | 0.2 |
+| Mosquitto         | 0.1 |
+| Kafka             | 1.8 |
+| Hadoop            | 2.2 |
+| Spark & Kaspacore | 3.5 |
+| OpenSearch        | 2.6 |
+| Zabbix Server     | 0.8 |
+| Zabbix Agent      | 0.1 |
 
 ## Example of System Configuration
 
@@ -44,15 +43,10 @@
 | ---             | :---:    |
 | Ubuntu Server   | 0.3      |
 | Docker Engine   | 0.1      |
-| ELK | 3.7 |
+| OpenSearch      | 2.6      |
 | Zabbix Server   | 0.8      |
 | Zabbix Agent    | 0.1      |
-| **Total**       | **5.0**  |
-| **Recommended** | **16.0** |
-
-| Zabbix Server | 0.4 |
-| Zabbix Agent | 0.007 |
-| Total | 4.5 |
-| Recommended | 8.0 |
+| **Total**       | **3.9**  |
+| **Recommended** | **8.0** |
 
 [>> Back to HOME](https://github.com/mata-elang-stable/developersguide/wiki)
