@@ -27,18 +27,16 @@
 
 ### Defense Center
 
-| Service         | Minimum Memory (GB) |
-| ---             | :---:    |
-| Ubuntu Server   | 0.3      |
-| Docker Engine   | 0.1      |
-| Mosquitto       | 0.1      |
-| Kafka           | 1.8      |
-| Hadoop          | 2.2      |
-| Spark           | 1.1      |
-| Kaspacore       | 2.2      |
-| Zabbix Agent    | 0.1      |
-| **Total**       | **7.9**  |
-| **Recommended** | **16.0** |
+| Service | Minimum Memory (GB) |
+| --- | :---: |
+| Ubuntu Server     | 0.3      |
+| Docker Engine     | 0.1      |
+| Mosquitto         | 0.1      |
+| Kafka             | 1.8      |
+| Hadoop            | 2.2      |
+| Spark & Kaspacore | 3.5      |
+| **Total**         | **8.0**  |
+| **Recommended**   | **16.0** |
 
 ### Dashboard
 
