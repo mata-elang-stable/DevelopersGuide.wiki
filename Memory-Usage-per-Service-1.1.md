@@ -38,7 +38,7 @@ This information here shows the minimum amount of memory required for each servi
 | Kafka             | 1.8      |
 | Hadoop            | 2.2      |
 | Spark & Kaspacore | 3.5      |
-| **Net Total **    | **8.0**  |
+| **Net Total**     | **8.0**  |
 | **Recommended**   | **16.0** |
 
 ### Dashboard
