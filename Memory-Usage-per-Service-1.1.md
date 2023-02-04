@@ -53,7 +53,7 @@ This information here shows the minimum amount of memory required for each servi
 | **Net Total**   | **3.9**  |
 | **Recommended** | **8.0**  |
 
-### All-in-one Defense Center (Defense Center & Dashboard)
+### All-in-one Defense Center (Defense Center + Dashboard)
 
 | Service | Minimum Memory (GB) |
 | --- | :---: |
