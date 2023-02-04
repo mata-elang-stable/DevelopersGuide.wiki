@@ -17,7 +17,7 @@ This information here shows the minimum amount of memory required for each servi
 
 ## Examples of Server Configuration
 
-#### Sensor
+### Sensor
 
 | Service         | Minimum Memory (GB) |
 | ---             | :---:   |
@@ -28,7 +28,7 @@ This information here shows the minimum amount of memory required for each servi
 | **Net Total**   | **0.7** |
 | **Recommended** | **2.0** |
 
-#### Defense Center
+### Defense Center
 
 | Service | Minimum Memory (GB) |
 | --- | :---: |
@@ -41,7 +41,7 @@ This information here shows the minimum amount of memory required for each servi
 | **Net Total **    | **8.0**  |
 | **Recommended**   | **16.0** |
 
-#### Dashboard
+### Dashboard
 
 | Service         | Minimum Memory (GB) |
 | ---             | :---:    |
@@ -53,7 +53,7 @@ This information here shows the minimum amount of memory required for each servi
 | **Net Total**   | **3.9**  |
 | **Recommended** | **8.0**  |
 
-#### All-in-one Defense Center
+### All-in-one Defense Center (Defense Center & Dashboard)
 
 | Service | Minimum Memory (GB) |
 | --- | :---: |
