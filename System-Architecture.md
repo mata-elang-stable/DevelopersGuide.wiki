@@ -1,7 +1,6 @@
 ## System Overview
 
-Need revision
-![Mata Elang](https://user-images.githubusercontent.com/11935643/156874133-a4cc472b-75ce-4cce-ba4a-d849cc547296.png)
+![Mata Elang](https://github.com/alfiyansys/ME-1.1-Developers-Guide/blob/main/assets/mata-elang-system-architecture.png?raw=true)
 
 | Service | Explanation |
 | -- | -- |
