@@ -2,13 +2,13 @@
 
 The minimum configuration of the system is a set of one pc for "Sensor" and one server for "Defense Center".
 
-![Mata Elang](https://user-images.githubusercontent.com/11935643/156874133-a4cc472b-75ce-4cce-ba4a-d849cc547296.png)
+![Mata Elang](https://github.com/alfiyansys/ME-1.1-Developers-Guide/blob/main/assets/mata-elang-system-architecture.png?raw=true)
 
 ## Network Configuration
 
 The following figure shows the common network topology with one firewall and one server for "Defense Center". At a minimum use of the configuration, we only use one sensor to monitor the private network. In this case, the sensor is placed in a different network address with the defense center.
 
-![Network Configuration](https://user-images.githubusercontent.com/11935643/163120831-2f985cbc-1f27-46e6-a31e-fbfdfc7b5747.png)
+![Network Configuration](https://github.com/alfiyansys/ME-1.1-Developers-Guide/blob/main/assets/mata-elang-network-sensor-architecture.png?raw=true)
 
 ## Specifications of Minimum Configuration
 
