@@ -5,9 +5,7 @@
   - [2.2 Confluent Platform (Kafka)](#22-confluent-platform-kafka)
   - [2.3 Spark & KaspaCore](#23-spark--kaspacore)
   - [2.4 Hadoop](#24-hadoop)
-  - [2.5 Cassandra](#25-cassandra)
-  - [2.6 ELK (Elasticsearch, Logstash & Kibana)](#26-elk-elasticsearch-logstash--kibana)
-  - [2.7 Zabbix](#27-zabbix)
+  - [2.5 OLK (OpenSearch, Logstash & Kibana)](#25-opensearch-elasticsearch-fork-logstash-kibana)
 
 # 1. Sensor
 
