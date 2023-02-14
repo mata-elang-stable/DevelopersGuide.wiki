@@ -82,9 +82,7 @@ Range: public = external publishing, docker = valid only within Docker, local = 
 Range: public = external publishing, docker = valid only within Docker, local = valid only on localhost
 
 ## 2.5 OpenSearch (ElasticSearch fork), Logstash, Kibana
-
-// need revision
-![OLK](https://user-images.githubusercontent.com/11935643/163314285-5c9dde0a-dc80-451e-aa10-b0d87af6f6da.png)
+![OLK](https://github.com/alfiyansys/ME-1.1-Developers-Guide/blob/main/assets/mata-elang-kafka-opensearch.png?raw=true)
 
 Domain | Product | Service | Range | Port | Remarks
 -- | -- | -- | -- | -- | --
