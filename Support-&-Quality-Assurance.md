@@ -4,7 +4,7 @@
 
 | Version | Release | End of Support |
 | --- | --- | --- |
-| 1.0 | April 2022 | March 2024 |
+| 1.0 | March 2023 | March 2025 |
 
 ## Quality Assurance
 
