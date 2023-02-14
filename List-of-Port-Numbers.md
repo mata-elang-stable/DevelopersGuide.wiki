@@ -53,8 +53,7 @@ Range: public = external publishing, docker = valid only within Docker, local = 
 
 ## 2.3 Spark & KaspaCore
 
-// need revision
-![Spark](https://user-images.githubusercontent.com/11935643/163191955-0f1e8d6a-4669-4cd7-a605-eed8275181a1.png)
+![Spark](https://github.com/alfiyansys/ME-1.1-Developers-Guide/blob/main/assets/mata-elang-kaspacore.png?raw=true)
 
 | Domain | Product | Service | Range | Port | Remarks |
 | --- | --- | --- | --- | --- | --- |
