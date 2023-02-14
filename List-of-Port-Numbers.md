@@ -55,6 +55,7 @@ Range: public = external publishing, docker = valid only within Docker, local = 
 
 ## 2.3 Spark & KaspaCore
 
+// need revision
 ![Spark](https://user-images.githubusercontent.com/11935643/163191955-0f1e8d6a-4669-4cd7-a605-eed8275181a1.png)
 
 | Domain | Product | Service | Range | Port | Remarks |
@@ -83,44 +84,18 @@ Range: public = external publishing, docker = valid only within Docker, local = 
 
 Range: public = external publishing, docker = valid only within Docker, local = valid only on localhost
 
-## 2.5 Cassandra
+## 2.5 OpenSearch (ElasticSearch fork), Logstash, Kibana
 
-![Cassandra](https://user-images.githubusercontent.com/11935643/156877883-49d5f8d0-adf2-45b2-a038-172c4339aa90.png)
+// need revision
+![OLK](https://user-images.githubusercontent.com/11935643/163314285-5c9dde0a-dc80-451e-aa10-b0d87af6f6da.png)
 
-| Domain | Product | Service | Range | Port | Remarks |
-| --- | --- | --- | --- | --- | --- |
-| Host | Cassandra | Cassandra | public | 9042 |   |
-| Host | Cassandra | Cassandra Storage | local | 7000 |   |
-| Host | Cassandra | JMX | local | 7199 |   |
-| Host | Cassandra | JMX | local | random |   |	
-
-Range: public = external publishing, docker = valid only within Docker, local = valid only on localhost
-
-## 2.6 ELK (Elasticsearch, Logstash & Kibana)
-
-![ELK](https://user-images.githubusercontent.com/11935643/163314285-5c9dde0a-dc80-451e-aa10-b0d87af6f6da.png)
-
-| Domain | Product | Service | Range | Port | Remarks |
-| --- | --- | --- | --- | --- | --- |
-| Docker | Elasticsearch | REST API | public | 9200 | REST API |	
-| Docker | Elasticsearch | Node | public | 9300 |     |
-| Docker | Logstash | REST API | public | 9600 | REST API |
-| Docker | Logstash | TCP Input | public | 5000 |     |
-| Docker | Logstash | Beats Input | public | 5044 |     |
-| Docker | Kibana | Kibana | public | 5601 | WEB UI |
-
-Range: public = external publishing, docker = valid only within Docker, local = valid only on localhost
-
-## 2.7 Zabbix
-
-![Zabbix](https://user-images.githubusercontent.com/11935643/163511925-3fc882df-ac92-4995-b869-d5a4f993f318.png)
-
-| Domain | Product | Service | Range | Port | Remarks |
-| --- | --- | --- | --- | --- | --- |
-| HOST | Zabbix | Agent | public | 10050 |     |
-| HOST | Zabbix | Server | public | 10051 |     |
-| HOST | MariaDB | MariaDB | local | 3306 |     |
-| HOST | Apache HTTP | HTTP | public | 80 | WEB UI |
+Domain | Product | Service | Range | Port | Remarks
+-- | -- | -- | -- | -- | --
+Docker | OpenSearch | REST API | public | 9200 | REST API
+Docker | OpenSearch | Node | public | 9300 |  
+Docker | Logstash | REST API | public | 9600 | REST API
+Docker | Logstash | TCP Input | public | 5000 |  
+Docker | Logstash | Beats Input | public | 5044 |  
 
 Range: public = external publishing, docker = valid only within Docker, local = valid only on localhost
 
