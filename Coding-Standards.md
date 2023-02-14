@@ -4,13 +4,13 @@ In Mata Elang development, there are minimal coding standards to improve and mai
 
 ## Cording Styles
 
-- [Declare](#declare)
-- [Names](#names)
+- [Declaration](#declaration)
+- [Naming](#naming)
 - [Line breaking](#line-breaking)
 - [Comments](#comments)
 - [Indentation](#indentation)
 
-## Declare
+## Declaration
 
 - Be sure to declare variables and functions at the beginning of the script.
 
@@ -38,7 +38,7 @@ int intColumnC;
 intColumnC = 323;
 ```
   
-## Names
+## Naming
 
 - Naming variables are adjusted globally for easy understanding by others.
 - Use descriptive verbs in function names.
