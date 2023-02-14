@@ -16,10 +16,6 @@ https://github.com/mata-elang-stable/developersguide/wiki/development-procedure
 
 https://github.com/mata-elang-stable/developersguide/wiki/test-requirements
 
-# Coding Standards
-
-https://github.com/mata-elang-stable/developersguide/wiki/coding-standards
-
 # Licensing
 
 https://github.com/mata-elang-stable/developersguide/wiki/license
