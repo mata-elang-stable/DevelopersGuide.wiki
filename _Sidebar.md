@@ -2,8 +2,6 @@
 
 Welcome to the Developer's Guide wiki!
 
-- [HOME](https://github.com/mata-elang-stable/developersguide/wiki)
-
 ## 1. [Overview](https://github.com/mata-elang-stable/developersguide/wiki/overview)
 
 - [Purpose of This Document](https://github.com/mata-elang-stable/developersguide/wiki/overview#purpose-of-this-document)
@@ -13,10 +11,10 @@ Welcome to the Developer's Guide wiki!
 ## 2. System Overview
 
 - [System Architecture](https://github.com/mata-elang-stable/developersguide/wiki/system-architecture)
-- [System Configuration](https://github.com/mata-elang-stable/developersguide/wiki/System-Configuration)  
-- [List of Products](https://github.com/mata-elang-stable/developersguide/wiki/list-of-products)   
+- [System Configuration](https://github.com/mata-elang-stable/developersguide/wiki/system-configuration)
+- [List of Products](https://github.com/mata-elang-stable/DevelopersGuide/wiki/List-of-Products-1.1)
 - [List of Port Numbers](https://github.com/mata-elang-stable/developersguide/wiki/list-of-port-numbers)   
-- [Memory Usage per Service](https://github.com/mata-elang-stable/developersguide/wiki/Memory-Usage-per-Service)  
+- [Memory Usage per Service](https://github.com/mata-elang-stable/DevelopersGuide/wiki/Memory-Usage-per-Service-1.1)  
 
 ## 3. Development
 
